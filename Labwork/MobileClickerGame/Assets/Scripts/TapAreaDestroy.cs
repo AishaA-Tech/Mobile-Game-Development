@@ -22,17 +22,18 @@ public class TapAreaDestroy : MonoBehaviour
         {
             Working = true; // Inidcating this part of the code is run
             Score++;
+            PlayerTouch.GetComponent<PlayerTouch>().Score = Score; // Updating score
             // Destroying both the tap and clickable
+            Debug.Log(Working); // Checking for functionality
             other.gameObject.SetActive(false); // Disabling the object instead of destroying it
             Destroy(this.gameObject);
-        }
-        PlayerTouch.GetComponent<PlayerTouch>().Score = Score; // Updating score
+        }       
 
     }
 
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(Working); // Checking for functionality
+        
     }
 }

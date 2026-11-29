@@ -10,6 +10,8 @@ public class PlayerTouch : MonoBehaviour
     public int Score; // Stores active score
     public int TouchTimes; // Number of times player touches the screen
 
+    [SerializeField] GameObject Completion;
+
     //Player Tap Destroy Object
     public GameObject PlayerTapArea;
 
@@ -44,8 +46,11 @@ public class PlayerTouch : MonoBehaviour
 
                 TouchTimes++; // Increasing touch number with each touch
             }
-             //Removing break line to see if taps are improved.
+            //Removing break line to see if taps are improved.
+
+            Completion.GetComponent<GameComplete>().FinalScore = Score;
         }
+
 
         if (TouchTimes >= 25) // Ending the game when the player has tapped 25 times
         {
