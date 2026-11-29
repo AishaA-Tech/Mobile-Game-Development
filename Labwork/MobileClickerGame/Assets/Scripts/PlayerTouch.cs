@@ -44,7 +44,7 @@ public class PlayerTouch : MonoBehaviour
 
                 TouchTimes++; // Increasing touch number with each touch
             }
-             //Had to take away break line
+             //Removing break line to see if taps are improved.
         }
 
         if (TouchTimes >= 25) // Ending the game when the player has tapped 25 times
