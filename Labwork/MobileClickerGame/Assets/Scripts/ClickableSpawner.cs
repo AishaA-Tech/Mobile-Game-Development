@@ -13,7 +13,7 @@ public class ClickableSpawner : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() 
     {
-        // NOT NEEDED MANUALLY ADDING IN EDITOR
+        // NOT NEEDED, MANUALLY ADDING IN EDITOR
         /*foreach (GameObject Clickable in GameObject.FindGameObjectsWithTag("Clickable"))
         {
             ClickableList.Add(Clickable);
