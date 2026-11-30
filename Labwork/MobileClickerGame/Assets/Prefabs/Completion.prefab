@@ -44,6 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f220857359ba0d6478092062a7d0d1b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameComplete
-  FinalScore: 0
-  FinalScoreTxt: {fileID: 0}
-  PlayerTouch: {fileID: 3564745142836237413, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+  score: 0
+  finalScore: {fileID: 0}
+  playerTouch: {fileID: 3564745142836237413, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}

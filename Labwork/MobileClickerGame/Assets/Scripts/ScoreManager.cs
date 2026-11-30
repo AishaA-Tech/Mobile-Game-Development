@@ -5,9 +5,9 @@ using TMPro;
 
 public class ScoreManager : MonoBehaviour
 {
-    public int Score; // Stores game score
-    public TextMeshProUGUI ScoreDisplay; // Score text game object
-    public GameObject PlayerTouch; // To get in game score
+    public int score; // Stores game score
+    public TextMeshProUGUI scoreDisplay; // Score text game object
+    public GameObject playerTouch; // To get in game score
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,7 +19,7 @@ public class ScoreManager : MonoBehaviour
     void Update()
     {
         // Displaying current score on screen
-        Score = PlayerTouch.GetComponent<PlayerTouch>().Score;
-        ScoreDisplay.text = "" + Score;
+        score = playerTouch.GetComponent<PlayerTouch>().score;
+        scoreDisplay.text = "" + score;
     }
 }

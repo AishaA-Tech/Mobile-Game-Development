@@ -6,9 +6,9 @@ using TMPro;
 
 public class GameComplete : MonoBehaviour
 {
-    public int FinalScore; // Attempt to prevent losing value of score
-    public TextMeshProUGUI FinalScoreTxt; // Holds final score text game object
-    public GameObject PlayerTouch; // To get in game score
+    public int score; // Attempt to prevent losing value of score
+    public TextMeshProUGUI finalScore; // Holds final score text game object
+    public GameObject playerTouch; // To get in game score
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,6 +20,7 @@ public class GameComplete : MonoBehaviour
     void Update()
     {
         // Displaying final score on screen
-        FinalScoreTxt.text = "" + FinalScore;
+        score = playerTouch.GetComponent<PlayerTouch>().score;
+        finalScore.text = "" + score;
     }
 }

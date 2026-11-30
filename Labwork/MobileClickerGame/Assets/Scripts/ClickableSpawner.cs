@@ -7,7 +7,7 @@ public class ClickableSpawner : MonoBehaviour
 
     // New script attempting new technique of spawning in objects and fixing object overlapping.
 {
-    [SerializeField] List<GameObject> ClickableList = new List<GameObject>();
+    [SerializeField] List<GameObject> clickableList = new List<GameObject>();
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,7 +16,7 @@ public class ClickableSpawner : MonoBehaviour
         // NOT NEEDED, MANUALLY ADDING IN EDITOR
         /*foreach (GameObject Clickable in GameObject.FindGameObjectsWithTag("Clickable"))
         {
-            ClickableList.Add(Clickable);
+            clickableList.Add(Clickable);
         }*/
         
         // Starting the spawn waves
@@ -34,9 +34,9 @@ public class ClickableSpawner : MonoBehaviour
             while (Clickables < 5)
             {
                 // Spawning random clickable by enabling
-                int ListTotal = ClickableList.Count;
+                int ListTotal = clickableList.Count;
                 int RandomSpot = Random.Range(0, ListTotal);
-                GameObject SpawnThis = ClickableList[RandomSpot];
+                GameObject SpawnThis = clickableList[RandomSpot];
 
                 // "Spawning" an object from the pooling script at a random location
                 SpawnThis.SetActive(true);

@@ -7,13 +7,13 @@ using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch; //so it doesn't retur
 
 public class PlayerTouch : MonoBehaviour
 {
-    public int Score; // Stores active score
-    public int TouchTimes; // Number of times player touches the screen
+    public int score; // Stores active score
+    public int touchTimes; // Number of times player touches the screen
 
-    [SerializeField] GameObject Completion;
+    [SerializeField] GameObject completion;
 
     //Player Tap Destroy Object
-    public GameObject PlayerTapArea;
+    public GameObject playerTapArea;
 
     protected void OnEnable() //Allows script to use EnhancedTouch.Touch
     {
@@ -23,8 +23,8 @@ public class PlayerTouch : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Score = 0;
-        TouchTimes = 0;
+        score = 0;
+        touchTimes = 0;
         // Setting variables to 0 when game starts
     }
 
@@ -36,23 +36,22 @@ public class PlayerTouch : MonoBehaviour
         { 
             if (touch.isTap) // If the detected touch is a tap
             {
-                Vector3 CameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
-                CameraPos.z = 0; // Ensuring objects appear on screen
-                Instantiate(PlayerTapArea, CameraPos, Quaternion.identity); // Summoning the tap area object
+                Vector3 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
+                cameraPos.z = 0; // Ensuring objects appear on screen
+                Instantiate(playerTapArea, cameraPos, Quaternion.identity); // Summoning the tap area object
                 Debug.Log($"Screen pos of touch: {touch.screenPosition}"); // Checking for functionality
 
                 //Vibrate on tap
                 Handheld.Vibrate();
 
-                TouchTimes++; // Increasing touch number with each touch
+                touchTimes++; // Increasing touch number with each touch
             }
             //Removing break line to see if taps are improved.
 
-            Completion.GetComponent<GameComplete>().FinalScore = Score;
+            completion.GetComponent<GameComplete>().score = score;
         }
 
-
-        if (TouchTimes >= 25) // Ending the game when the player has tapped 25 times
+        if (touchTimes >= 25) // Ending the game when the player has tapped 25 times
         {
             
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
