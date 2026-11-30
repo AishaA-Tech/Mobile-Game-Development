@@ -16,7 +16,7 @@ public class ClickableSpawner : MonoBehaviour
         // NOT NEEDED, MANUALLY ADDING IN EDITOR
         /*foreach (GameObject Clickable in GameObject.FindGameObjectsWithTag("Clickable"))
         {
-            clickableList.Add(Clickable);
+            cSlickableList.Add(Clickable);
         }*/
         
         // Starting the spawn waves
