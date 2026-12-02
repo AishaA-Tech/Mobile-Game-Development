@@ -26,26 +26,26 @@ public class ClickableSpawner : MonoBehaviour
     IEnumerator SpawnClickables() // Self explanation
     {
 
-        int Clickables = 0; // Amount of things spawned
-        int SpawnWaves = 0; // Amount of waves
+        int clickables = 0; // Amount of things spawned
+        int spawnWaves = 0; // Amount of waves
 
-        while (SpawnWaves < 5)
+        while (spawnWaves < 5)
         {
-            while (Clickables < 5)
+            while (clickables < 5)
             {
                 // Spawning random clickable by enabling
-                int ListTotal = clickableList.Count;
-                int RandomSpot = Random.Range(0, ListTotal);
-                GameObject SpawnThis = clickableList[RandomSpot];
+                int listTotal = clickableList.Count;
+                int randomSpot = Random.Range(0, listTotal);
+                GameObject spawnThis = clickableList[randomSpot];
 
                 // "Spawning" an object from the pooling script at a random location
-                SpawnThis.SetActive(true);
+                spawnThis.SetActive(true);
 
-                Clickables++;
+                clickables++;
                 yield return new WaitForSeconds(1.0f); // Waiting time
             }
-            SpawnWaves++;
-            Clickables = 0; // Resetting so another wave of spawns is possible
+            spawnWaves++;
+            clickables = 0; // Resetting so another wave of spawns is possible
             yield return new WaitForSeconds(1.0f); // Waiting time
 
         }
