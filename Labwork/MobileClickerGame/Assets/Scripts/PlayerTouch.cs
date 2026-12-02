@@ -13,7 +13,7 @@ public class PlayerTouch : MonoBehaviour
     [SerializeField] GameObject completion;
 
     //Player Tap Destroy Object
-    public GameObject playerTapArea;
+    [SerializeField] PoolingRegularTaps poolerRegularTaps;
 
     protected void OnEnable() //Allows script to use EnhancedTouch.Touch
     {
@@ -38,7 +38,10 @@ public class PlayerTouch : MonoBehaviour
             {
                 Vector3 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
                 cameraPos.z = 0; // Ensuring objects appear on screen
-                Instantiate(playerTapArea, cameraPos, Quaternion.identity); // Summoning the tap area object
+
+                // "Spawning" a regular tap from the pooling script at tap location
+                poolerRegularTaps.GetRegularTap(cameraPos);
+
                 Debug.Log($"Screen pos of touch: {touch.screenPosition}"); // Checking for functionality
 
                 //Vibrate on tap

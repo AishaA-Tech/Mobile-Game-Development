@@ -26,7 +26,7 @@ public class TapAreaDestroy : MonoBehaviour
             // Destroying both the tap and clickable
             Debug.Log(working); // Checking for functionality
             other.gameObject.SetActive(false); // Disabling the object instead of destroying it
-            Destroy(this.gameObject);
+            this.gameObject.SetActive(false);
         }       
 
     }
