@@ -1506,9 +1506,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fca087810828bea4abe9e4ce9e9d3e5c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
-  Score: 0
-  ScoreDisplay: {fileID: 597472945}
-  PlayerTouch: {fileID: 1301842571}
+  score: 0
+  scoreDisplay: {fileID: 597472945}
+  playerTouch: {fileID: 1301842571}
 --- !u!4 &951147021
 Transform:
   m_ObjectHideFlags: 0
@@ -1796,7 +1796,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cc093d7bb370ff46b16aea33af7917b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PoolingClickables
-  ClickableTemp: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
+  clickableTemp: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
 --- !u!4 &1218949166
 Transform:
   m_ObjectHideFlags: 0
@@ -1917,7 +1917,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e1b2fdd19d74ba64d80af6ae6df0b685, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClickableSpawner
-  ClickableList:
+  clickableList:
   - {fileID: 708507212}
   - {fileID: 483461407}
   - {fileID: 716797490}
@@ -1934,8 +1934,8 @@ MonoBehaviour:
   - {fileID: 689512830}
   - {fileID: 632057364}
   - {fileID: 2048024010}
-  - {fileID: 29540475}
   - {fileID: 202590272}
+  - {fileID: 1855917507}
 --- !u!1 &1301842571 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3564745142836237413, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
@@ -2205,6 +2205,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
+--- !u!1 &1855917507 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
+  m_PrefabInstance: {fileID: 1855917506}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2048024010 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}

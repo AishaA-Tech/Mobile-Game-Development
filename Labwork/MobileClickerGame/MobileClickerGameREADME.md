@@ -4,17 +4,19 @@
 
 ## Unity Editor References
 
-**Initial Attempt at Touch Controls**: https://discussions.unity.com/t/getting-touch-actions-with-new-input-system/789871/5
+**Initial Attempt at Touch Controls**: Getting Touch Actions with New Input System (2020). https://discussions.unity.com/t/getting-touch-actions-with-new-input-system/789871/5.
+
+**Fixing Player Tap Bug:** New input system not registering tap as performed, always cancelled (2025). https://discussions.unity.com/t/new-input-system-not-registering-tap-as-performed-always-cancelled/1595902/2.
 
 ## Coding References
 
-**Current Touch Controls Implementation**: https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.html
-https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.EnhancedTouchSupport.html
+**Current Touch Controls Implementation**: Namespace UnityEngine.InputSystem.EnhancedTouch | Input System | 1.0.2 (no date). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.html.
+Class EnhancedTouchSupport | Input System | 1.0.2 (no date). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.EnhancedTouchSupport.html.
 
-**Optimising by Pooling Objects**: https://medium.com/unity-coder-corner/unity-creating-an-object-pooling-system-5cdf59c758ac
-
+**Optimising by Pooling Objects**: Quinn, M. (2022) Unity: Creating an Object Pooling System. https://medium.com/unity-coder-corner/unity-creating-an-object-pooling-system-5cdf59c758ac.
 ## Wiki References
 
-**Why pooling is beneficial:** https://medium.com/@vayupuththira2017/boosting-game-performance-with-object-pooling-why-every-developer-should-care-75dbe17ae054
+**Why pooling is beneficial:** Vernughanan (2025) Boosting Game Performance with Object Pooling: Why Every Developer Should Care?! https://medium.com/@vayupuththira2017/boosting-game-performance-with-object-pooling-why-every-developer-should-care-75dbe17ae054.
 
-**Why overlapping affects performance:** https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/physics-optimization/cpu/collision-layers
+**Why overlapping affects performance:** Use the layer collision matrix to reduce overlaps • Optimize the physics system for CPU usage • 6000.0 • Unity Editor (no date). https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/physics-optimization/cpu/collision-layers.
+
