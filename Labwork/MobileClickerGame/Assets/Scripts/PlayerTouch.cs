@@ -34,8 +34,15 @@ public class PlayerTouch : MonoBehaviour
         // Checking each touch on the screen
         foreach (Touch touch in Touch.activeTouches)
         {
+            //Double tap check
+            if (touch.isTap && touch.tapCount > 1)
+            {
+                //To do
+            }
+
+
             //Debug.Log($"Touch is tap: {touch.isTap}, start pos: { touch.startScreenPosition}, current pos: {touch.startScreenPosition}, current phase: {touch.phase}");
-            if (touch.isTap) // If the detected touch is a tap
+            else if (touch.isTap) // If the detected touch is a tap
             {
                 Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
 
@@ -49,11 +56,28 @@ public class PlayerTouch : MonoBehaviour
 
                 touchTimes++; // Increasing touch number with each touch
             }
-            //Removing break line to see if taps are improved.
-            
 
+            //SWIPE
+            // Touch is not a tap
+            else if(!touch.isInProgress )
+            {
+                Vector2 touchVector = touch.screenPosition - touch.startScreenPosition;
+                float swipeThreshold = 50.0f;
+                if (touchVector.magnitude > swipeThreshold)
+                {
+                    // Do the swipe
+                }
+
+                //Check x y for direction of swipes
+                Vector2 swipeDirection = touchVector.normalized;
+            }
+
+            //Removing break line to see if taps are improved.
             completion.GetComponent<GameComplete>().score = score;
         }
+
+
+
 
         if (touchTimes >= 25) // Ending the game when the player has tapped 25 times
         {
