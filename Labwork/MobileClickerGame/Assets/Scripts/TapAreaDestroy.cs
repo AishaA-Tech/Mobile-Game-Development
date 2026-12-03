@@ -1,4 +1,7 @@
 using UnityEngine;
+using System.Collections;
+using System.Collections.Generic;
+using Unity.VisualScripting;
 
 public class TapAreaDestroy : MonoBehaviour
 {
@@ -27,8 +30,20 @@ public class TapAreaDestroy : MonoBehaviour
             Debug.Log(working); // Checking for functionality
             other.gameObject.SetActive(false); // Disabling the object instead of destroying it
             this.gameObject.SetActive(false);
-        }       
+        }
 
+        else
+        {
+            StartCoroutine(DelayTime(1.0f));
+            this.gameObject.SetActive(false);
+        }
+        
+    }
+
+    //Creating a method for delay needs
+    public IEnumerator DelayTime(float delay)
+    {
+        yield return new WaitForSeconds(delay);
     }
 
     // Update is called once per frame

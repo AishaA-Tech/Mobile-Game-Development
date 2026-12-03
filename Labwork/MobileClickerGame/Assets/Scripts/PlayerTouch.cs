@@ -50,6 +50,7 @@ public class PlayerTouch : MonoBehaviour
                 touchTimes++; // Increasing touch number with each touch
             }
             //Removing break line to see if taps are improved.
+            
 
             completion.GetComponent<GameComplete>().score = score;
         }
