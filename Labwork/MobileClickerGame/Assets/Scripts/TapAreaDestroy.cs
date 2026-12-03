@@ -16,6 +16,7 @@ public class TapAreaDestroy : MonoBehaviour
         playerTouch = GameObject.FindWithTag("PlayerTouch"); // Reference to update score
         score = playerTouch.GetComponent<PlayerTouch>().score;
         working = false; // Debugging purposes
+
     }
 
     // Tap area colliding with clickables
@@ -31,24 +32,27 @@ public class TapAreaDestroy : MonoBehaviour
             other.gameObject.SetActive(false); // Disabling the object instead of destroying it
             this.gameObject.SetActive(false);
         }
+        
+    }
 
-        else
+
+    //Creating a method for delay needs
+    private IEnumerator SelfDisable()
+    {
+        while (this.gameObject.activeSelf == true)
         {
-            StartCoroutine(DelayTime(1.0f));
+            yield return new WaitForSeconds(1.0f);
             this.gameObject.SetActive(false);
         }
         
     }
 
-    //Creating a method for delay needs
-    public IEnumerator DelayTime(float delay)
-    {
-        yield return new WaitForSeconds(delay);
-    }
-
     // Update is called once per frame
     void Update()
     {
-        
+        if (this.gameObject.activeSelf == true)
+        {
+            StartCoroutine(SelfDisable());
+        }
     }
 }
