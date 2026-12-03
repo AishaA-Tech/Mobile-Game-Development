@@ -1665,7 +1665,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1099427201}
-  - component: {fileID: 1099427202}
   m_Layer: 0
   m_Name: ObjectRandomSpawner
   m_TagString: Untagged
@@ -1688,19 +1687,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1099427202
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1099427200}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7cbaee7a58cac5c499c963a45b7089f4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  PoolingObject: {fileID: 1218949165}
 --- !u!1001 &1099644935
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1776,27 +1762,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1218949166}
-  - component: {fileID: 1218949165}
+  - component: {fileID: 1218949167}
   m_Layer: 0
-  m_Name: ClickablePooler
+  m_Name: RegularTapsPooler
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &1218949165
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1218949164}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cc093d7bb370ff46b16aea33af7917b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PoolingClickables
-  clickableTemp: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
+  m_IsActive: 1
 --- !u!4 &1218949166
 Transform:
   m_ObjectHideFlags: 0
@@ -1812,6 +1785,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1218949167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1218949164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 850a1214aaa952d43be6cb2c05968276, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PoolingRegularTaps
+  regularTapArea: {fileID: 6955158676051698475, guid: 3e8975e17642fdc4c8e46da62b5ac66c, type: 3}
 --- !u!1001 &1232389711
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2289,6 +2275,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+      propertyPath: playerTapArea
+      value: 
+      objectReference: {fileID: 1218949167}
+    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+      propertyPath: poolerRegularTaps
+      value: 
+      objectReference: {fileID: 1218949167}
     - target: {fileID: 3564745142836237413, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
       propertyPath: m_Name
       value: PlayerTouch

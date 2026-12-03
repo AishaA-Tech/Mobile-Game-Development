@@ -13,7 +13,7 @@ public class PlayerTouch : MonoBehaviour
     [SerializeField] GameObject completion;
 
     //Player Tap Destroy Object
-    public GameObject playerTapArea;
+    [SerializeField] PoolingRegularTaps poolerRegularTaps;
 
     protected void OnEnable() //Allows script to use EnhancedTouch.Touch
     {
@@ -33,27 +33,54 @@ public class PlayerTouch : MonoBehaviour
     {
         // Checking each touch on the screen
         foreach (Touch touch in Touch.activeTouches)
-        { 
-            if (touch.isTap) // If the detected touch is a tap
+        {
+            //Double tap check
+            if (touch.isTap && touch.tapCount > 1)
             {
-                Vector3 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
-                cameraPos.z = 0; // Ensuring objects appear on screen
-                Instantiate(playerTapArea, cameraPos, Quaternion.identity); // Summoning the tap area object
-                Debug.Log($"Screen pos of touch: {touch.screenPosition}"); // Checking for functionality
+                //To do
+            }
+
+
+            //Debug.Log($"Touch is tap: {touch.isTap}, start pos: { touch.startScreenPosition}, current pos: {touch.startScreenPosition}, current phase: {touch.phase}");
+            else if (touch.isTap) // If the detected touch is a tap
+            {
+                Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
+
+                // "Spawning" a regular tap from the pooling script at tap location
+                poolerRegularTaps.GetRegularTap(cameraPos);
+
+                //Debug.Log($"Screen pos of touch: {touch.screenPosition}"); // Checking for functionality
 
                 //Vibrate on tap
                 Handheld.Vibrate();
 
                 touchTimes++; // Increasing touch number with each touch
             }
-            //Removing break line to see if taps are improved.
 
+            //SWIPE
+            // Touch is not a tap
+            else if(!touch.isInProgress )
+            {
+                Vector2 touchVector = touch.screenPosition - touch.startScreenPosition;
+                float swipeThreshold = 50.0f;
+                if (touchVector.magnitude > swipeThreshold)
+                {
+                    // Do the swipe
+                }
+
+                //Check x y for direction of swipes
+                Vector2 swipeDirection = touchVector.normalized;
+            }
+
+            //Removing break line to see if taps are improved.
             completion.GetComponent<GameComplete>().score = score;
         }
 
+
+
+
         if (touchTimes >= 25) // Ending the game when the player has tapped 25 times
         {
-            
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
 

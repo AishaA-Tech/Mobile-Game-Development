@@ -4,8 +4,8 @@ MonoImporter:
   externalObjects: {}
   serializedVersion: 2
   defaultReferences:
-  - Completion: {fileID: 6551965427126452087, guid: 14831193c4072d8448d3ecffe670aea3, type: 3}
-  - PlayerTapArea: {fileID: 6955158676051698475, guid: 3e8975e17642fdc4c8e46da62b5ac66c, type: 3}
+  - completion: {fileID: 6551965427126452087, guid: 14831193c4072d8448d3ecffe670aea3, type: 3}
+  - poolerRegularTaps: {instanceID: 0}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 

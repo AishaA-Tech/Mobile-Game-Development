@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 
@@ -31,8 +31,8 @@ public class PoolingClickables : MonoBehaviour
                 return pool[i];
             }
         }
-        /* If the empty space (inactive object) is not found, 
-           another clickable is created and added to the collection */
+        If the empty space (inactive object) is not found, 
+           another clickable is created and added to the collection
         GameObject objectToSpawn = Instantiate(prefabClickable, location, Quaternion.identity);
         pool.Add(objectToSpawn);
         spawnedTotal++;
@@ -56,4 +56,4 @@ public class PoolingClickables : MonoBehaviour
     {
         
     }
-}
+}*/
