@@ -41,9 +41,9 @@ public class PoolingRegularTaps : MonoBehaviour
     }
 
     // Other scripts can access and utilise the pool/collection
-    public GameObject GetRegularTap(Vector3 Location)
+    public GameObject GetRegularTap(Vector3 location)
     {
-        return SpawnRegularTaps(regularTapArea, poolRegularTaps, Location);
+        return SpawnRegularTaps(regularTapArea, poolRegularTaps, location);
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
