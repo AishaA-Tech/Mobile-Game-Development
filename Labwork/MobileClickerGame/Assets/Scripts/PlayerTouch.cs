@@ -33,16 +33,16 @@ public class PlayerTouch : MonoBehaviour
     {
         // Checking each touch on the screen
         foreach (Touch touch in Touch.activeTouches)
-        { 
+        {
+            //Debug.Log($"Touch is tap: {touch.isTap}, start pos: { touch.startScreenPosition}, current pos: {touch.startScreenPosition}, current phase: {touch.phase}");
             if (touch.isTap) // If the detected touch is a tap
             {
-                Vector3 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
-                cameraPos.z = 0; // Ensuring objects appear on screen
+                Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
 
                 // "Spawning" a regular tap from the pooling script at tap location
                 poolerRegularTaps.GetRegularTap(cameraPos);
 
-                Debug.Log($"Screen pos of touch: {touch.screenPosition}"); // Checking for functionality
+                //Debug.Log($"Screen pos of touch: {touch.screenPosition}"); // Checking for functionality
 
                 //Vibrate on tap
                 Handheld.Vibrate();
@@ -57,7 +57,6 @@ public class PlayerTouch : MonoBehaviour
 
         if (touchTimes >= 25) // Ending the game when the player has tapped 25 times
         {
-            
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
 

@@ -36,10 +36,10 @@ public class TapAreaDestroy : MonoBehaviour
     }
 
 
-    //Creating a method for delay needs
+    //Creating a method for self disable with delay
     private IEnumerator SelfDisable()
     {
-        while (this.gameObject.activeSelf == true)
+        while (this.gameObject.activeSelf == true) //while game object is active
         {
             yield return new WaitForSeconds(1.0f);
             this.gameObject.SetActive(false);
@@ -50,7 +50,7 @@ public class TapAreaDestroy : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (this.gameObject.activeSelf == true)
+        if (this.gameObject.activeSelf == true) //if the game oject is active
         {
             StartCoroutine(SelfDisable());
         }

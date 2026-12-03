@@ -1174,6 +1174,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3032637758032051531, guid: 14831193c4072d8448d3ecffe670aea3, type: 3}
+      propertyPath: score
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3032637758032051531, guid: 14831193c4072d8448d3ecffe670aea3, type: 3}
       propertyPath: finalScore
       value: 
       objectReference: {fileID: 1062050881}
