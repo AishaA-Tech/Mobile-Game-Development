@@ -20,7 +20,6 @@ public class GameComplete : MonoBehaviour
     void Update()
     {
         // Displaying final score on screen
-        score = playerTouch.GetComponent<PlayerTouch>().score;
         finalScore.text = "" + score;
     }
 }
