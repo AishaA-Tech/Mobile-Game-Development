@@ -261,63 +261,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1049516114520470336, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
   m_PrefabInstance: {fileID: 846791391}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &101121814
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 2103.0967
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 903.54553
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269074247617785235, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-      propertyPath: m_Name
-      value: DoubleTapArea
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
 --- !u!1 &123039424 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
@@ -2333,6 +2276,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+      propertyPath: DoubleTap
+      value: 
+      objectReference: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
+    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
       propertyPath: playerTapArea
       value: 
       objectReference: {fileID: 1218949167}
@@ -2404,4 +2351,3 @@ SceneRoots:
   - {fileID: 1218949166}
   - {fileID: 1245720880}
   - {fileID: 449982559}
-  - {fileID: 101121814}

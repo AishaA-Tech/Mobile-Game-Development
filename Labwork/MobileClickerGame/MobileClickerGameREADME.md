@@ -14,6 +14,9 @@
 Class EnhancedTouchSupport | Input System | 1.0.2 (no date). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.EnhancedTouchSupport.html.
 
 **Optimising by Pooling Objects**: Quinn, M. (2022) Unity: Creating an Object Pooling System. https://medium.com/unity-coder-corner/unity-creating-an-object-pooling-system-5cdf59c758ac.
+
+**Enhanced Touch tap count to create a double tap:** Struct Touch | Input System | 1.0.2 (no date). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.Touch.html#UnityEngine_InputSystem_EnhancedTouch_Touch_tapCount.
+
 ## Wiki References
 
 **Why pooling is beneficial:** Vernughanan (2025) Boosting Game Performance with Object Pooling: Why Every Developer Should Care?! https://medium.com/@vayupuththira2017/boosting-game-performance-with-object-pooling-why-every-developer-should-care-75dbe17ae054.

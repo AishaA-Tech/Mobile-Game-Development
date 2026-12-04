@@ -15,6 +15,8 @@ public class PlayerTouch : MonoBehaviour
     //Player Tap Destroy Object
     [SerializeField] PoolingRegularTaps poolerRegularTaps;
 
+    [SerializeField] GameObject DoubleTap;
+
     protected void OnEnable() //Allows script to use EnhancedTouch.Touch
     {
         EnhancedTouchSupport.Enable();
@@ -37,7 +39,8 @@ public class PlayerTouch : MonoBehaviour
             //Double tap check
             if (touch.isTap && touch.tapCount > 1)
             {
-                //To do
+                Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
+                Instantiate(DoubleTap, cameraPos, Quaternion.identity);
             }
 
 
