@@ -37,7 +37,7 @@ public class PlayerTouch : MonoBehaviour
         foreach (Touch touch in Touch.activeTouches)
         {
             //Double tap check
-            if (touch.isTap && touch.tapCount > 1)
+            if (touch.isTap && touch.tapCount == 2)
             {
                 Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
                 Instantiate(DoubleTap, cameraPos, Quaternion.identity);
@@ -45,7 +45,7 @@ public class PlayerTouch : MonoBehaviour
 
 
             //Debug.Log($"Touch is tap: {touch.isTap}, start pos: { touch.startScreenPosition}, current pos: {touch.startScreenPosition}, current phase: {touch.phase}");
-            else if (touch.isTap) // If the detected touch is a tap
+            else if (touch.isTap && touch.tapCount == 1) // If the detected touch is a tap
             {
                 Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
 
