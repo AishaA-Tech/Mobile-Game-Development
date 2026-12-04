@@ -33,7 +33,7 @@ public class PoolingRegularTaps : MonoBehaviour
             }
         }
         /* If the empty space (inactive object) is not found, 
-           another clickable is created and added to the collection */
+           another tap area is created and added to the collection */
         GameObject objectToSpawn = Instantiate(regularTapPrefab, location, Quaternion.identity);
         pool.Add(objectToSpawn);
         spawnedTotal++;

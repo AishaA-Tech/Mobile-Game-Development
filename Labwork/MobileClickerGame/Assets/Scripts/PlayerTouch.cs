@@ -14,6 +14,7 @@ public class PlayerTouch : MonoBehaviour
 
     //Player Tap Destroy Object
     [SerializeField] PoolingRegularTaps poolerRegularTaps;
+    [SerializeField] PoolingDoubleTaps poolerDoubleTaps;
 
     //For double tap implementation
     [SerializeField] GameObject DoubleTap;
@@ -43,11 +44,12 @@ public class PlayerTouch : MonoBehaviour
             if (touch.isTap && touch.tapCount == 2)
             {
                 Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
-                Instantiate(DoubleTap, cameraPos, Quaternion.identity);
+                poolerDoubleTaps.GetDoubleTap(cameraPos);
+
+                //Vibrate on tap
+                Handheld.Vibrate();
             }
 
-
-            //Debug.Log($"Touch is tap: {touch.isTap}, start pos: { touch.startScreenPosition}, current pos: {touch.startScreenPosition}, current phase: {touch.phase}");
             else if (touch.isTap && touch.tapCount != 2) // If the detected touch is a tap
             {
                 Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
