@@ -71,7 +71,7 @@ public class PlayerTouch : MonoBehaviour
             else if(!touch.isInProgress)
             {
                 Vector2 touchVector = touch.screenPosition - touch.startScreenPosition;
-                float swipeThreshold = 50.0f;
+                float swipeThreshold = 100.0f;
                 if (touchVector.magnitude > swipeThreshold)
                 {
                     // Do the swipe
@@ -81,12 +81,12 @@ public class PlayerTouch : MonoBehaviour
                 //Check x for right and left direction of swipes
                 Vector2 swipeDirection = touchVector.normalized;
 
-                if (swipeDirection.x > 0)
+                if (swipeDirection.x > 0.5)
                 {
                     //swipe right
                     Debug.Log("Swipe right");
                 }
-                else if (swipeDirection.x < 0)
+                else if (swipeDirection.x < -0.5)
                 {
                     //swipe left
                     Debug.Log("Swipe left");
