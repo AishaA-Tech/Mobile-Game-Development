@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2669168351982869880}
   m_Layer: 0
   m_Name: DoubleTapArea
-  m_TagString: Untagged
+  m_TagString: Tap
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -105,7 +105,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4fb4eab9cfa40e5468eef5635a914bd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TapAreaDestroy
-  working: 0
 --- !u!58 &2669168351982869880
 CircleCollider2D:
   m_ObjectHideFlags: 0

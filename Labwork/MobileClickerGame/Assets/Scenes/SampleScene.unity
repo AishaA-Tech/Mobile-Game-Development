@@ -2839,14 +2839,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1971090895}
     - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
-      propertyPath: DoubleTap
-      value: 
-      objectReference: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
-    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
-      propertyPath: playerTapArea
-      value: 
-      objectReference: {fileID: 1218949167}
-    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
       propertyPath: poolerDoubleTaps
       value: 
       objectReference: {fileID: 130967603}

@@ -48,7 +48,10 @@ MonoBehaviour:
   score: 0
   touchTimes: 0
   completion: {fileID: 6551965427126452087, guid: 14831193c4072d8448d3ecffe670aea3, type: 3}
-  playerTapArea: {fileID: 6955158676051698475, guid: 3e8975e17642fdc4c8e46da62b5ac66c, type: 3}
+  poolerRegularTaps: {fileID: 0}
+  poolerDoubleTaps: {fileID: 0}
+  DoubleTap: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
+  Swiper: {fileID: 0}
 --- !u!114 &6730928578157184459
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6298108688844806744}
   - component: {fileID: 6373925039088030512}
   - component: {fileID: 6840855759286984754}
+  - component: {fileID: -7477809405328480256}
   m_Layer: 0
   m_Name: TempSpawn3
   m_TagString: Clickable
@@ -156,3 +157,15 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 7
+--- !u!114 &-7477809405328480256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15198431378239209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31d87fbf30ddd344999add808ebe596a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GotClicked
