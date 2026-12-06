@@ -6,6 +6,7 @@ MonoImporter:
   defaultReferences:
   - completion: {fileID: 6551965427126452087, guid: 14831193c4072d8448d3ecffe670aea3, type: 3}
   - poolerRegularTaps: {instanceID: 0}
+  - DoubleTap: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 

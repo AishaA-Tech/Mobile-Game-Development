@@ -271,6 +271,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1049516114520470336, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
   m_PrefabInstance: {fileID: 1542794677}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &130967602
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 130967604}
+  - component: {fileID: 130967603}
+  m_Layer: 0
+  m_Name: DoubleTapsPooler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &130967603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 130967602}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cb6da6f05283fb4f9eca82d86877d0f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PoolingDoubleTaps
+  doubleTapArea: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
+--- !u!4 &130967604
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 130967602}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.00883, y: -0.52236, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &165492988 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
@@ -2276,9 +2321,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+      propertyPath: DoubleTap
+      value: 
+      objectReference: {fileID: 6955158676051698475, guid: c05403b56aabdd24191d6f781ecd8aaf, type: 3}
+    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
       propertyPath: playerTapArea
       value: 
       objectReference: {fileID: 1218949167}
+    - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+      propertyPath: poolerDoubleTaps
+      value: 
+      objectReference: {fileID: 130967603}
     - target: {fileID: 1394879494095375152, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
       propertyPath: poolerRegularTaps
       value: 
@@ -2347,3 +2400,4 @@ SceneRoots:
   - {fileID: 1218949166}
   - {fileID: 1245720880}
   - {fileID: 449982559}
+  - {fileID: 130967604}

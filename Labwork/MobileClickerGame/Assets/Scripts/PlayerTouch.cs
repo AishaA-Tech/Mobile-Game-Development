@@ -14,6 +14,11 @@ public class PlayerTouch : MonoBehaviour
 
     //Player Tap Destroy Object
     [SerializeField] PoolingRegularTaps poolerRegularTaps;
+    [SerializeField] PoolingDoubleTaps poolerDoubleTaps;
+
+    //For double tap implementation
+    [SerializeField] GameObject DoubleTap;
+    
 
     protected void OnEnable() //Allows script to use EnhancedTouch.Touch
     {
@@ -34,15 +39,18 @@ public class PlayerTouch : MonoBehaviour
         // Checking each touch on the screen
         foreach (Touch touch in Touch.activeTouches)
         {
+
             //Double tap check
-            if (touch.isTap && touch.tapCount > 1)
+            if (touch.isTap && touch.tapCount == 2)
             {
-                //To do
+                Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
+                poolerDoubleTaps.GetDoubleTap(cameraPos);
+
+                //Vibrate on tap
+                Handheld.Vibrate();
             }
 
-
-            //Debug.Log($"Touch is tap: {touch.isTap}, start pos: { touch.startScreenPosition}, current pos: {touch.startScreenPosition}, current phase: {touch.phase}");
-            else if (touch.isTap) // If the detected touch is a tap
+            else if (touch.isTap && touch.tapCount != 2) // If the detected touch is a tap
             {
                 Vector2 cameraPos = Camera.main.ScreenToWorldPoint(touch.screenPosition);
 
@@ -57,6 +65,7 @@ public class PlayerTouch : MonoBehaviour
                 touchTimes++; // Increasing touch number with each touch
             }
 
+            /*
             //SWIPE
             // Touch is not a tap
             else if(!touch.isInProgress )
@@ -71,6 +80,7 @@ public class PlayerTouch : MonoBehaviour
                 //Check x y for direction of swipes
                 Vector2 swipeDirection = touchVector.normalized;
             }
+            */
 
             //Removing break line to see if taps are improved.
             completion.GetComponent<GameComplete>().score = score;
