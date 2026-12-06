@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 8180498100535056035}
   - component: {fileID: 7391283214005680759}
   - component: {fileID: 3130539096483004154}
+  - component: {fileID: -5791406320972940787}
   m_Layer: 0
   m_Name: SwipePart
-  m_TagString: Untagged
+  m_TagString: Swipe
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -105,7 +106,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4fb4eab9cfa40e5468eef5635a914bd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TapAreaDestroy
-  working: 0
 --- !u!61 &3130539096483004154
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -152,3 +152,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 15}
   m_EdgeRadius: 0
+--- !u!114 &-5791406320972940787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6955158676051698475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fb4eab9cfa40e5468eef5635a914bd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TapAreaDestroy

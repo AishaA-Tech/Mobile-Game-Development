@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Clickable
   - PlayerTouch
+  - Swipe
+  - Tap
   layers:
   - Default
   - TransparentFX
