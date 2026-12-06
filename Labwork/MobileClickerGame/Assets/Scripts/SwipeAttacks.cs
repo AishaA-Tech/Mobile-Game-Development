@@ -11,13 +11,14 @@ public class SwipeAttacks : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        int listTotal = swipePartList.Count;
+      
     }
 
     IEnumerator DefineSwipeRight()
     {
         for (int i = 0; i < 3; i++)
         {
+            //Activates half the screen swipe parts one by one
             Debug.Log("IENUM right");
             GameObject thisSwipe = swipePartList[i];
             thisSwipe.SetActive(true);
@@ -27,7 +28,16 @@ public class SwipeAttacks : MonoBehaviour
 
     IEnumerator DefineSwipeLeft()
     {
-        yield return null;
+        int totalList = swipePartList.Count; //Activating other half of screen swipe parts in opposite direction
+
+        for (int i = (totalList - 1); i > 2 ; i--) //Backwards
+        {
+            //Activates half the screen swipe parts one by one
+            Debug.Log("IENUM left");
+            GameObject thisSwipe = swipePartList[i];
+            thisSwipe.SetActive(true);
+            yield return new WaitForSeconds(0.2f);
+        }
     }
 
     public void SwipeRight()

@@ -94,6 +94,7 @@ public class PlayerTouch : MonoBehaviour
                 {
                     //swipe left
                     Debug.Log("Swipe left");
+                    Swiper.SwipeLeft();
                 }
             }
 
