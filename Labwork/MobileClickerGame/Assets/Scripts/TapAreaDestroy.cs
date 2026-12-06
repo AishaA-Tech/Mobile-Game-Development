@@ -54,5 +54,6 @@ public class TapAreaDestroy : MonoBehaviour
         {
             StartCoroutine(SelfDisable());
         }
+
     }
 }
