@@ -65,22 +65,33 @@ public class PlayerTouch : MonoBehaviour
                 touchTimes++; // Increasing touch number with each touch
             }
 
-            /*
+         
             //SWIPE
             // Touch is not a tap
-            else if(!touch.isInProgress )
+            else if(!touch.isInProgress)
             {
                 Vector2 touchVector = touch.screenPosition - touch.startScreenPosition;
                 float swipeThreshold = 50.0f;
                 if (touchVector.magnitude > swipeThreshold)
                 {
                     // Do the swipe
+                    Debug.Log("Swipe");
                 }
 
-                //Check x y for direction of swipes
+                //Check x for right and left direction of swipes
                 Vector2 swipeDirection = touchVector.normalized;
+
+                if (swipeDirection.x > 0)
+                {
+                    //swipe right
+                    Debug.Log("Swipe right");
+                }
+                else if (swipeDirection.x < 0)
+                {
+                    //swipe left
+                    Debug.Log("Swipe left");
+                }
             }
-            */
 
             //Removing break line to see if taps are improved.
             completion.GetComponent<GameComplete>().score = score;

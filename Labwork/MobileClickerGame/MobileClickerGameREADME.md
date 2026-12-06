@@ -17,6 +17,17 @@ Class EnhancedTouchSupport | Input System | 1.0.2 (no date). https://docs.unity3
 
 **Enhanced Touch tap count to create a double tap:** Struct Touch | Input System | 1.0.2 (no date). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.Touch.html#UnityEngine_InputSystem_EnhancedTouch_Touch_tapCount.
 
+**Enhanced Touch unity docs (touch screen position and touch start screen position) to detect a swipe:** Struct Touch | Input System | 1.0.2 (no date b). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.Touch.html#UnityEngine_InputSystem_EnhancedTouch_Touch_screenPosition.
+Struct Touch | Input System | 1.0.2 (no date c). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.Touch.html#UnityEngine_InputSystem_EnhancedTouch_Touch_startScreenPosition.
+
+**Enhanced Touch - checking if touch is in progress:** Struct Touch | Input System | 1.0.2 (no date d). https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.Touch.html#UnityEngine_InputSystem_EnhancedTouch_Touch_isInProgress.
+
+**Unity docs .magnitude to create a swipe threshold:** magnitude • Vector2 • 6000.6 • Unity Editor (no date). https://docs.unity.com/en-us/engine/6000.6/script-reference/unityengine/vector2/magnitude.
+
+
+**Unity API .normalized to find direction of swipes:** normalized • Vector2 • 6000.3 • Unity Editor (no date). https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/vector2/normalized.
+
+
 ## Wiki References
 
 **Why pooling is beneficial:** Vernughanan (2025) Boosting Game Performance with Object Pooling: Why Every Developer Should Care?! https://medium.com/@vayupuththira2017/boosting-game-performance-with-object-pooling-why-every-developer-should-care-75dbe17ae054.
