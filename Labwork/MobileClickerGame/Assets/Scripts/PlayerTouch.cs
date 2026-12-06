@@ -18,7 +18,10 @@ public class PlayerTouch : MonoBehaviour
 
     //For double tap implementation
     [SerializeField] GameObject DoubleTap;
-    
+
+    //Swipe script access
+    [SerializeField] SwipeAttacks Swiper;
+
 
     protected void OnEnable() //Allows script to use EnhancedTouch.Touch
     {
@@ -85,6 +88,7 @@ public class PlayerTouch : MonoBehaviour
                 {
                     //swipe right
                     Debug.Log("Swipe right");
+                    Swiper.SwipeRight();
                 }
                 else if (swipeDirection.x < -0.5)
                 {
