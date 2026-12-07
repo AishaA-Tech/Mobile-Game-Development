@@ -98,10 +98,10 @@ public class PlayerTouch : MonoBehaviour
                 }
             }
 
-            //Removing break line to see if taps are improved.
-            completion.GetComponent<GameComplete>().score = score;
         }
 
+        //Removing break line to see if taps are improved.
+        completion.GetComponent<GameComplete>().score = score;
 
 
 
