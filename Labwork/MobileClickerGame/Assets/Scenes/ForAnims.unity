@@ -380,7 +380,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3
+      value: Monster
       objectReference: {fileID: 0}
     - target: {fileID: 1049516114520470336, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_LocalPosition.x
@@ -421,18 +421,6 @@ PrefabInstance:
     - target: {fileID: 1049516114520470336, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6298108688844806744, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6298108688844806744, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6298108688844806744, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
-      propertyPath: m_Color.r
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

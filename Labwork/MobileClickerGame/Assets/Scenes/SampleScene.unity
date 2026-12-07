@@ -129,7 +129,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (13)
+      value: Monster13
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -200,7 +200,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (12)
+      value: Monster12
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -397,7 +397,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (8)
+      value: Monster8
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -671,7 +671,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (14)
+      value: Monster14
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -732,7 +732,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (15)
+      value: Monster15
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1068,7 +1068,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (11)
+      value: Monster11
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1491,7 +1491,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (6)
+      value: Monster6
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1552,7 +1552,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (10)
+      value: Monster10
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1613,7 +1613,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (1)
+      value: Monster1
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1721,7 +1721,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (3)
+      value: Monster3
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1802,7 +1802,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (16)
+      value: Monster16
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -1894,7 +1894,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (2)
+      value: Monster2
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -2005,7 +2005,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (4)
+      value: Monster4
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -2154,7 +2154,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3
+      value: Monster
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -2276,7 +2276,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (7)
+      value: Monster7
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -2398,7 +2398,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (5)
+      value: Monster5
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -2516,7 +2516,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (17)
+      value: Monster17
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
@@ -2714,7 +2714,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_Name
-      value: TempSpawn3 (9)
+      value: Monster9
       objectReference: {fileID: 0}
     - target: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
       propertyPath: m_IsActive
