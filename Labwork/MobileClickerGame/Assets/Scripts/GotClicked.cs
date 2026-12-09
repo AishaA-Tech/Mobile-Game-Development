@@ -5,10 +5,10 @@ using Unity.VisualScripting;
 
 public class GotClicked : MonoBehaviour
 {
-    //Public score variable to access
+    // Public score variable to access
     private GameObject playerTouch;
     private int score;
-    public bool GameOver; //if game is over
+    public bool GameOver; // For if game is over
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,7 +16,7 @@ public class GotClicked : MonoBehaviour
     {
         playerTouch = GameObject.FindWithTag("PlayerTouch"); // Reference to update score
         score = playerTouch.GetComponent<PlayerTouch>().score;
-        GameOver = playerTouch.GetComponent<PlayerTouch>().GameOver;
+        GameOver = playerTouch.GetComponent<PlayerTouch>().GameOver; // Getting the current state of the bool
     }
 
     // Tap area colliding with clickables
@@ -52,17 +52,17 @@ public class GotClicked : MonoBehaviour
 
     IEnumerator GameOverDelay() //to let last animation play fully
     {
-        Debug.Log("Detect Game Over anim");
-        GameOver = true;
-        yield return new WaitForSeconds(2.0f);
-        playerTouch.GetComponent<PlayerTouch>().GameOver = GameOver;
+        GameOver = true; // Declaring game over
+        yield return new WaitForSeconds(2.0f); // Allowing anim to fully play
+        playerTouch.GetComponent<PlayerTouch>().GameOver = GameOver; // Updating current state
     }
 
     private void IsGameOver()
     {
+        // Checking if the last animation plays
         if (this.GetComponent<Animator>().GetCurrentAnimatorStateInfo(0).IsName("Monster_stage4"))
         {
-            StartCoroutine(GameOverDelay());
+            StartCoroutine(GameOverDelay()); // Using a coroutine to add delay
         }
     }
 
@@ -70,6 +70,6 @@ public class GotClicked : MonoBehaviour
     void Update()
     {
         score = playerTouch.GetComponent<PlayerTouch>().score;
-        IsGameOver();
+        IsGameOver(); // A check
     }
 }

@@ -8,9 +8,8 @@ using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch; //so it doesn't retur
 public class PlayerTouch : MonoBehaviour
 {
     public int score; // Stores active score
-    public int touchTimes; // Number of times player touches the screen
 
-    public bool GameOver;
+    public bool GameOver; // Current state of whether game is in play
 
     [SerializeField] GameObject completion;
 
@@ -34,7 +33,6 @@ public class PlayerTouch : MonoBehaviour
     void Start()
     {
         score = 0;
-        touchTimes = 0;
         // Setting variables to 0 when game starts
 
         GameOver = false; //game is not over
