@@ -25,7 +25,7 @@ public class OnCloseNotification : MonoBehaviour
     {
         if (!hasFocus)
         {
-            AndroidNotification notification = new AndroidNotification()
+            AndroidNotification notification = new AndroidNotification() // New notification
             {
                 Title = "Come Back!!!",
                 Text = "Play one more time and beat your last score",
@@ -41,10 +41,4 @@ public class OnCloseNotification : MonoBehaviour
 
     }
 
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
