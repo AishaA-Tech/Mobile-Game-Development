@@ -5,6 +5,18 @@ TextureImporter:
   - first:
       213: 5491592492391808800
     second: MonsterIcon_0
+  - first:
+      213: 5877430199627348724
+    second: MonsterIcon_1
+  - first:
+      213: -453163517801322351
+    second: MonsterIcon_2
+  - first:
+      213: -2492170360905131529
+    second: MonsterIcon_3
+  - first:
+      213: 2405405591109729574
+    second: MonsterIcon_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -24,7 +36,7 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
-  isReadable: 0
+  isReadable: 1
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
@@ -113,23 +125,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MonsterIcon_0
+      name: MonsterIcon_1
       rect:
         serializedVersion: 2
-        x: 9
-        y: 15
-        width: 146
-        height: 129
+        x: 27
+        y: 36
+        width: 145
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02f3730b64e063c40800000000000000
-      internalID: 5491592492391808800
+      spriteID: 4faf0f860a3d09150800000000000000
+      internalID: 5877430199627348724
       vertices: []
       indices: 
       edges: []
@@ -138,7 +150,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fd6d6f16ce5b5214a826b8dfa566496f
     internalID: 0
     vertices: []
     indices: 
@@ -149,6 +161,10 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       MonsterIcon_0: 5491592492391808800
+      MonsterIcon_1: 5877430199627348724
+      MonsterIcon_2: -453163517801322351
+      MonsterIcon_3: -2492170360905131529
+      MonsterIcon_4: 2405405591109729574
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

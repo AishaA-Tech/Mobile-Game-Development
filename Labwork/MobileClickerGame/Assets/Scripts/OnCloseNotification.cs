@@ -22,6 +22,8 @@ public class OnCloseNotification : MonoBehaviour
         var notification = new AndroidNotification();
         notification.Title = "Come Back!!!";
         notification.Text = "Play one more time and beat your last score";
+        notification.SmallIcon = "small_icon";
+        notification.LargeIcon = "big_small"
     }
 
     // Update is called once per frame
