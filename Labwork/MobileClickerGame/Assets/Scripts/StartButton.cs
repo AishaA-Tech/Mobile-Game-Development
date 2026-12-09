@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class StartButton : MonoBehaviour
 {
-    public void Start()
+    public void StartGame()
     {
         Handheld.Vibrate(); // Vibration when game restarts
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
