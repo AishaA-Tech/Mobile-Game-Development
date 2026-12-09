@@ -33,6 +33,8 @@ Struct Touch | Input System | 1.0.2 (no date c). https://docs.unity3d.com/Packag
 
 **Detecting incoming calls, or if the player has lost focus:** Detecting an incomming call in Unity App and pausing a game. (2018). https://discussions.unity.com/t/detecting-an-incomming-call-in-unity-app-and-pausing-a-game/695400.
 
+**Local notifications on mobile:** - YouTube (no date b). https://m.youtube.com/watch?v=XjxRL7Ax9-I&pp=ugUEEgJlbtIHCQmxCAGHKiGM7w%3D%3D.
+
 ## Wiki References
 
 **Why pooling is beneficial:** Vernughanan (2025) Boosting Game Performance with Object Pooling: Why Every Developer Should Care?! https://medium.com/@vayupuththira2017/boosting-game-performance-with-object-pooling-why-every-developer-should-care-75dbe17ae054.
