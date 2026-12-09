@@ -26,6 +26,6 @@ public class PauseManager : MonoBehaviour
     public void Resume()// Close pause menu
     {
         pauseUI.SetActive(false);
-        Time.timeScale = 1;
+        Time.timeScale = 1; // Unfreeze the game
     }
 }
