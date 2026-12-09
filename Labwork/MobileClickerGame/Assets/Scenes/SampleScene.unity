@@ -514,6 +514,43 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &153471694
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 153471695}
+  m_Layer: 0
+  m_Name: PauseUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &153471695
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 153471694}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2157.5938, y: -34.06482, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 564398209}
+  - {fileID: 2129020040}
+  - {fileID: 178404269}
+  - {fileID: 1867070496}
+  - {fileID: 1585792690}
+  - {fileID: 1537217517}
+  m_Father: {fileID: 291324972}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &165492988 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
@@ -620,16 +657,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 178404268}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2129020040}
+  m_Father: {fileID: 153471695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.89854056}
   m_AnchorMax: {x: 0.5, y: 0.89854056}
-  m_AnchoredPosition: {x: -0.000015258789, y: 0}
+  m_AnchoredPosition: {x: -2155.1887, y: 317.7434}
   m_SizeDelta: {x: 515.3683, y: 76.6851}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &178404270
@@ -929,8 +966,7 @@ RectTransform:
   m_Children:
   - {fileID: 597472944}
   - {fileID: 474957182}
-  - {fileID: 564398209}
-  - {fileID: 554380234}
+  - {fileID: 153471695}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1270,7 +1306,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 474957184}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 554380235}
+        m_TargetAssemblyTypeName: PauseManager, Assembly-CSharp
+        m_MethodName: Pause
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &474957184
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1541,16 +1589,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 554380233}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 291324972}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 585, y: 1266}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &554380235
@@ -1565,6 +1613,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7f4b7f78da52b04d9b2bcdd86c3a956, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  pauseUI: {fileID: 153471694}
 --- !u!1 &557073627 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 15198431378239209, guid: 174e4042b783fba408c1489ee55697ba, type: 3}
@@ -1587,7 +1636,7 @@ GameObject:
   - component: {fileID: 564398211}
   - component: {fileID: 564398210}
   m_Layer: 5
-  m_Name: WhitenedPausePanel
+  m_Name: DarkenedPausePanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1604,14 +1653,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 2129020040}
-  m_Father: {fileID: 291324972}
+  m_Children: []
+  m_Father: {fileID: 153471695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: -0.00024414062}
+  m_AnchoredPosition: {x: -2157.5938, y: 34.06482}
+  m_SizeDelta: {x: 1170, y: 2531.9998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &564398210
 MonoBehaviour:
@@ -3225,18 +3273,18 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1537217516}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 986321166}
-  m_Father: {fileID: 2129020040}
+  m_Father: {fileID: 153471695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.68100005, y: 0.34038442}
   m_AnchorMax: {x: 0.9710001, y: 0.6078078}
-  m_AnchoredPosition: {x: 3, y: -2.5}
-  m_SizeDelta: {x: 1.7584839, y: -1.0554008}
+  m_AnchoredPosition: {x: -1812.2391, y: 12.911621}
+  m_SizeDelta: {x: 304.1676, y: 189.4303}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1537217518
 MonoBehaviour:
@@ -3281,7 +3329,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1537217519}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 554380235}
+        m_TargetAssemblyTypeName: PauseManager, Assembly-CSharp
+        m_MethodName: Restart
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1537217519
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3407,18 +3467,18 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1585792689}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 640185567}
-  m_Father: {fileID: 2129020040}
+  m_Father: {fileID: 153471695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.356, y: 0.34038442}
   m_AnchorMax: {x: 0.64400005, y: 0.6078078}
-  m_AnchoredPosition: {x: -0.19259644, y: -2.5}
-  m_SizeDelta: {x: 3.758484, y: -1.0554008}
+  m_AnchoredPosition: {x: -2155.3813, y: 12.911621}
+  m_SizeDelta: {x: 304.08206, y: 189.4303}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1585792691
 MonoBehaviour:
@@ -3463,7 +3523,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1585792692}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 554380235}
+        m_TargetAssemblyTypeName: PauseManager, Assembly-CSharp
+        m_MethodName: Resume
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1585792692
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3773,18 +3845,18 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1867070495}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 883779094}
-  m_Father: {fileID: 2129020040}
+  m_Father: {fileID: 153471695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.021328274, y: 0.34038442}
   m_AnchorMax: {x: 0.31300002, y: 0.6078078}
-  m_AnchoredPosition: {x: -1.3798828, y: -2.5}
-  m_SizeDelta: {x: -0.24150085, y: -1.0554}
+  m_AnchoredPosition: {x: -2503.6465, y: 12.911621}
+  m_SizeDelta: {x: 303.9109, y: 189.4303}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1867070497
 MonoBehaviour:
@@ -3829,7 +3901,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1867070498}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 554380235}
+        m_TargetAssemblyTypeName: PauseManager, Assembly-CSharp
+        m_MethodName: Home
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1867070498
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4029,17 +4113,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 178404269}
-  - {fileID: 1867070496}
-  - {fileID: 1585792690}
-  - {fileID: 1537217517}
-  m_Father: {fileID: 564398209}
+  m_Children: []
+  m_Father: {fileID: 153471695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.056418806, y: 0.35926065}
   m_AnchorMax: {x: 0.9476924, y: 0.6405798}
-  m_AnchoredPosition: {x: 0.000061035156, y: 0}
-  m_SizeDelta: {x: 0, y: 1.5643309e-10}
+  m_AnchoredPosition: {x: -2155.1887, y: 33.862915}
+  m_SizeDelta: {x: 1042.79, y: 712.3001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2129020041
 MonoBehaviour:
@@ -4278,6 +4358,7 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 246944778}
   - {fileID: 291324972}
+  - {fileID: 554380234}
   - {fileID: 951147021}
   - {fileID: 472496037}
   - {fileID: 1099427201}
