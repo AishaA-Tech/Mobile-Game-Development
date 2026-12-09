@@ -10,6 +10,8 @@ public class PlayerTouch : MonoBehaviour
     public int score; // Stores active score
     public int touchTimes; // Number of times player touches the screen
 
+    public bool GameOver;
+
     [SerializeField] GameObject completion;
 
     //Player Tap Destroy Object
@@ -34,6 +36,8 @@ public class PlayerTouch : MonoBehaviour
         score = 0;
         touchTimes = 0;
         // Setting variables to 0 when game starts
+
+        GameOver = false; //game is not over
     }
 
 
@@ -65,7 +69,6 @@ public class PlayerTouch : MonoBehaviour
                 //Vibrate on tap
                 Handheld.Vibrate();
 
-                touchTimes++; // Increasing touch number with each touch
             }
 
          
@@ -105,7 +108,7 @@ public class PlayerTouch : MonoBehaviour
 
 
 
-        if (touchTimes >= 25) // Ending the game when the player has tapped 25 times
+        if (GameOver) // Ending the game when the last anim for monster has played
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
