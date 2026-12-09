@@ -16,11 +16,13 @@ public class PauseManager : MonoBehaviour
     public void Restart() // Let player restart game
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        Time.timeScale = 1; // Unfreeze the game
     }
 
     public void Home()
     {
         //for when a start screen is added
+        Time.timeScale = 1; // Unfreeze the game
     }
 
     public void Resume()// Close pause menu
