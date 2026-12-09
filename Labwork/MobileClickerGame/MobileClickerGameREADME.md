@@ -31,6 +31,8 @@ Struct Touch | Input System | 1.0.2 (no date c). https://docs.unity3d.com/Packag
 
 **Using time to pause and unpause game:** YouTube (no date). https://m.youtube.com/watch?v=MNUYe0PWNNs.
 
+**Detecting incoming calls, or if the player has lost focus:** Detecting an incomming call in Unity App and pausing a game. (2018). https://discussions.unity.com/t/detecting-an-incomming-call-in-unity-app-and-pausing-a-game/695400.
+
 ## Wiki References
 
 **Why pooling is beneficial:** Vernughanan (2025) Boosting Game Performance with Object Pooling: Why Every Developer Should Care?! https://medium.com/@vayupuththira2017/boosting-game-performance-with-object-pooling-why-every-developer-should-care-75dbe17ae054.
