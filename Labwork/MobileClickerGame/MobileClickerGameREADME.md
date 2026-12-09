@@ -27,6 +27,8 @@ Struct Touch | Input System | 1.0.2 (no date c). https://docs.unity3d.com/Packag
 
 **Unity API .normalized to find direction of swipes:** normalized • Vector2 • 6000.3 • Unity Editor (no date). https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/vector2/normalized.
 
+**Checking for whether a specific animation is playing:** How can I check if an animation is playing or has finished? (Using Animator/C#) (2012). https://discussions.unity.com/t/how-can-i-check-if-an-animation-is-playing-or-has-finished-using-animator-c/57888/2.
+
 
 ## Wiki References
 
