@@ -30,4 +30,13 @@ public class PauseManager : MonoBehaviour
         pauseUI.SetActive(false);
         Time.timeScale = 1; // Unfreeze the game
     }
+
+    void OnApplicationFocus(bool hasFocus)
+    {
+        if (!hasFocus)
+        {
+            pauseUI.SetActive(true);
+            Time.timeScale = 0; // Freeze the game
+        }
+    }
 }
