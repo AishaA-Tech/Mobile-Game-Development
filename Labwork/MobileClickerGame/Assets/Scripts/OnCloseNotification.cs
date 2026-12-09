@@ -19,12 +19,28 @@ public class OnCloseNotification : MonoBehaviour
         };
         AndroidNotificationCenter.RegisterNotificationChannel(channel); ;
 
-        var notification = new AndroidNotification();
-        notification.Title = "Come Back!!!";
-        notification.Text = "Play one more time and beat your last score";
-        notification.SmallIcon = "small_icon";
-        notification.LargeIcon = "big_small"
     }
+
+    void OnApplicationFocus(bool hasFocus)
+    {
+        if (!hasFocus)
+        {
+            AndroidNotification notification = new AndroidNotification()
+            {
+                Title = "Come Back!!!",
+                Text = "Play one more time and beat your last score",
+                SmallIcon = "small_icon",
+                LargeIcon = "big_small",
+                FireTime = System.DateTime.Now.AddSeconds(1), // Timed notif
+
+            };
+
+            // Send notification
+            int identifier = AndroidNotificationCenter.SendNotification(notification, "channel_id");
+        }
+
+    }
+
 
     // Update is called once per frame
     void Update()
