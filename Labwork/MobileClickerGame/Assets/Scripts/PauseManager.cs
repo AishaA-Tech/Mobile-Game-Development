@@ -21,7 +21,8 @@ public class PauseManager : MonoBehaviour
 
     public void Home()
     {
-        //for when a start screen is added
+        //Return to start screen
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex - 1);
         Time.timeScale = 1; // Unfreeze the game
     }
 
