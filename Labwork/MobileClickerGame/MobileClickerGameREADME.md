@@ -42,4 +42,14 @@ Struct Touch | Input System | 1.0.2 (no date c). https://docs.unity3d.com/Packag
 **Why overlapping affects performance:** Use the layer collision matrix to reduce overlaps • Optimize the physics system for CPU usage • 6000.0 • Unity Editor (no date). https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/physics-optimization/cpu/collision-layers.
 
 # Downloading the Game
+**This version of the game is only for android phones, and is not compatible with IOS.**
+1. Visit https://github.com/AishaA-Tech/Mobile-Game-Development.git
+2. Download the zip file to your computer
+3. Locate the "DownloadGame" folder
+4. Connect your phone to your computer via USB cable
+5. Move the apk file from the download folder to the download folder on your phone
+6. On your phone download the apk file
+7. Give the necessary permissions and do necessary security checks
+8. You should now have the game!!
+
 
