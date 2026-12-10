@@ -41,3 +41,5 @@ Struct Touch | Input System | 1.0.2 (no date c). https://docs.unity3d.com/Packag
 
 **Why overlapping affects performance:** Use the layer collision matrix to reduce overlaps • Optimize the physics system for CPU usage • 6000.0 • Unity Editor (no date). https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/physics-optimization/cpu/collision-layers.
 
+# Downloading the Game
+
