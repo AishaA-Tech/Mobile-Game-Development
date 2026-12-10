@@ -44,7 +44,7 @@ public class ClickableSpawner : MonoBehaviour
                 yield return new WaitForSeconds(0.5f); // Waiting time
             }
             clickables = 0; // Resetting so another wave of spawns is possible
-            yield return new WaitForSeconds(1.0f); // Waiting time
+            yield return new WaitForSeconds(0.8f); // Waiting time
 
         }
     }
