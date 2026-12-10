@@ -8,17 +8,16 @@ public class ClickableSpawner : MonoBehaviour
     // New script attempting new technique of spawning in objects and fixing object overlapping.
 {
     [SerializeField] List<GameObject> clickableList = new List<GameObject>();
-    
+    [SerializeField] GameObject playerTouch; // To get GameOver
+
+    private bool GameOver; // If Game Over
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() 
     {
-        // NOT NEEDED, MANUALLY ADDING IN EDITOR
-        /*foreach (GameObject Clickable in GameObject.FindGameObjectsWithTag("Clickable"))
-        {
-            cSlickableList.Add(Clickable);
-        }*/
-        
+        GameOver = false; // Can be false as private bool
+
         // Starting the spawn waves
         StartCoroutine(SpawnClickables());
     }
@@ -27,11 +26,11 @@ public class ClickableSpawner : MonoBehaviour
     {
 
         int clickables = 0; // Amount of things spawned
-        int spawnWaves = 0; // Amount of waves
+        // No longer using spawn waves but checking if game over
 
-        while (spawnWaves < 5)
+        while (!GameOver) // Will stop spawning when game over
         {
-            while (clickables < 5)
+            while (clickables < 5 && !GameOver) // Will stop spawning when game over
             {
                 // Spawning random clickable by enabling
                 int listTotal = clickableList.Count;
@@ -42,9 +41,8 @@ public class ClickableSpawner : MonoBehaviour
                 spawnThis.SetActive(true);
 
                 clickables++;
-                yield return new WaitForSeconds(1.0f); // Waiting time
+                yield return new WaitForSeconds(0.5f); // Waiting time
             }
-            spawnWaves++;
             clickables = 0; // Resetting so another wave of spawns is possible
             yield return new WaitForSeconds(1.0f); // Waiting time
 
@@ -54,6 +52,6 @@ public class ClickableSpawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        GameOver = playerTouch.GetComponent<PlayerTouch>().GameOver; // Getting the current state of the bool
     }
 }

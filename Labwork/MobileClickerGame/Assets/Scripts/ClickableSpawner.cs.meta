@@ -1,2 +1,12 @@
 fileFormatVersion: 2
 guid: e1b2fdd19d74ba64d80af6ae6df0b685
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerTouch: {fileID: 3564745142836237413, guid: ac875e716aad7ad47a8d254fafef1c5f, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
