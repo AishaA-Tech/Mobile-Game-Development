@@ -1,0 +1,5085 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+
+struct Action_1_tA4CC4B05C836AB92F811D67AC960A6ED20CCCB7B;
+struct Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1;
+struct Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180;
+struct Func_3_tC721DF8CDD07ED66A4833A19A2ED2302608C906C;
+struct Func_3_t6F6D9932638EA1A5A45303C6626C818C25D164E5;
+struct InputStateHistory_1_tFE6497AA1E7DC5B54CA3C00976576A7E88C77798;
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B;
+struct List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4;
+struct Action_1U5BU5D_t18C922CAB85EAE463E29566305D718EF64B12A16;
+struct TMP_TextProcessingStack_1U5BU5D_t08293E0BB072311BB96170F351D1083BCA97B9B2;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259;
+struct DecimalU5BU5D_t93BA0C88FA80728F73B792EE1A5199D0C060B615;
+struct FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F;
+struct FontWeightU5BU5D_t2A406B5BAB0DD0F06E7F1773DB062E4AF98067BA;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct HighlightStateU5BU5D_tA878A0AF1F4F52882ACD29515AADC277EE135622;
+struct HorizontalAlignmentOptionsU5BU5D_t4D185662282BFB910D8B9A8199E91578E9422658;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D;
+struct MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct RichTextTagAttributeU5BU5D_t5816316EFD8F59DBC30B9F88E15828C564E47B6D;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99;
+struct TMP_ColorGradientU5BU5D_t2F65E8C42F268DFF33BB1392D94BCF5B5087308A;
+struct TMP_SubMeshUIU5BU5D_tC77B263183A59A75345C26152457207EAC3BBF29;
+struct TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354;
+struct TouchscreenU5BU5D_t73D22E3D2A7039C6C374D75B796C8F83BCA897E3;
+struct UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct WordWrapStateU5BU5D_t473D59C9DBCC949CE72EF1EB471CBA152A6CEAC9;
+struct TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860;
+struct ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC;
+struct Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B;
+struct Finger_t0E27A005E4B818F9D0078D69AF2B22649DDD4C6A;
+struct GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct ITextPreprocessor_tDBB49C8B68D7B80E8D233B9D9666C43981EFAAB9;
+struct LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A;
+struct OnCloseNotification_t36DEC131EA3391FF3B500E2DC82095F8E308ADB2;
+struct PauseManager_t84975A438A2233D672703B683A1E557962911022;
+struct PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4;
+struct PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018;
+struct PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976;
+struct RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct RestartButton_tE31C42DA1E529C34261F9515F4B3BA17B88C8327;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct ScoreManager_t86D4A06D4B38717B8C529883F37DA25BA5750F39;
+struct StartButton_tF8F6A56061EF51B26F82FD5C23D529D030248545;
+struct String_t;
+struct SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F;
+struct TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35;
+struct TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB;
+struct TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160;
+struct TMP_SpriteAnimator_t2E0F016A61CA343E3222FF51E7CF0E53F9F256E4;
+struct TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39;
+struct TMP_Style_tA9E5B1B35EBFE24EF980CEA03251B638282E120C;
+struct TMP_StyleSheet_t70C71699F5CB2D855C361DBB78A44C901236C859;
+struct TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5;
+struct TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D;
+struct TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF;
+struct TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
+struct VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+struct U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC;
+struct U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA;
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8;
+struct U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC;
+struct U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346;
+struct MissingCharacterEventCallback_t955241181324E0FEF9A9BDBA400E8780F8979DE6;
+struct U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93;
+
+IL2CPP_EXTERN_C RuntimeClass* AndroidNotificationCenter_t2CFF9EDE8FB85C6993B260A6A9E6225D384D173A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral19A6DACF755A0162592FDF052D22866C2C3AF479;
+IL2CPP_EXTERN_C String_t* _stringLiteral1B10C0A893C5AE544E442A08AA65C1542235C40F;
+IL2CPP_EXTERN_C String_t* _stringLiteral1D077C7487D85D3BEFB5B1F91EF17DD77F7F91BA;
+IL2CPP_EXTERN_C String_t* _stringLiteral290EBB0748839637C59B28BDDBD8C6F10B9A42AA;
+IL2CPP_EXTERN_C String_t* _stringLiteral332E1E0405F5BE7FDD2E3E5B99FE9192229DF3D2;
+IL2CPP_EXTERN_C String_t* _stringLiteral44C650B180A3116F1D402D06A1FED7A5FEA6D7F7;
+IL2CPP_EXTERN_C String_t* _stringLiteral4ABBB55A158BFE3F45205D44CAC9F2255C8F86A1;
+IL2CPP_EXTERN_C String_t* _stringLiteral4FDFDB6D0BCF673BCDC590B2A61B59D820679247;
+IL2CPP_EXTERN_C String_t* _stringLiteral5260DA087A42DA0A09C18DD8E5AC18CE37FC21C1;
+IL2CPP_EXTERN_C String_t* _stringLiteral544FB183C7926F8B5D3C4CAFC4B1ACCFA17C79F1;
+IL2CPP_EXTERN_C String_t* _stringLiteral7063CB90E9C902DCF902C432FD55998EF877915B;
+IL2CPP_EXTERN_C String_t* _stringLiteral84C8BF6DDBDDEC3A92AEA77ABF46CD671944B758;
+IL2CPP_EXTERN_C String_t* _stringLiteral8C7F93D6AC4827C370732FB5DEB56EBB28BA0E09;
+IL2CPP_EXTERN_C String_t* _stringLiteralA0DFB65E9A4D868602E865DD6492054E397FAEFC;
+IL2CPP_EXTERN_C String_t* _stringLiteralB62A6279BAC2671EC47564022B9FD24B0A1F5317;
+IL2CPP_EXTERN_C String_t* _stringLiteralB69964280F48BC439C9AF4C5F21CC892C8CBF75D;
+IL2CPP_EXTERN_C String_t* _stringLiteralBCAC5198CA8FBE0C2817AB852ADE682EB0E3157C;
+IL2CPP_EXTERN_C String_t* _stringLiteralC8BC34ACE98A26F112496A510E34CE10A5665B8E;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralF24B3D9A83BDB769F0F68BB28AED40F527504C11;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisGameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D_m33A6CA48284E31C4596D245C06BCC0674DF150EE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CDefineSwipeLeftU3Ed__3_System_Collections_IEnumerator_Reset_mE33A9F265AFE5184B9E4246518738011B03ED258_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CDefineSwipeRightU3Ed__2_System_Collections_IEnumerator_Reset_m84FDEA32C9FAE6C12F72EAB81CD52415E8E6B45D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CGameOverDelayU3Ed__6_System_Collections_IEnumerator_Reset_m7980D059595DCC3513FE67269B5A0F85927D1D76_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSelfDisableU3Ed__1_System_Collections_IEnumerator_Reset_mB16D9AD0378AE04E80FDEA7DAF8FBF428399D955_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSpawnClickablesU3Ed__4_System_Collections_IEnumerator_Reset_mE4018FD091FE0FD8119C7339D0FBAAA50F4B5C0F_RuntimeMethod_var;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+struct Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_marshaled_com;
+struct Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_marshaled_pinvoke;
+
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
+{
+};
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B  : public RuntimeObject
+{
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D  : public RuntimeObject
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+};
+struct U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* ___U3CU3E4__this;
+	int32_t ___U3CclickablesU3E5__1;
+	int32_t ___U3ClistTotalU3E5__2;
+	int32_t ___U3CrandomSpotU3E5__3;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CspawnThisU3E5__4;
+};
+struct U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* ___U3CU3E4__this;
+};
+struct U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* ___U3CU3E4__this;
+	int32_t ___U3CtotalListU3E5__1;
+	int32_t ___U3CiU3E5__2;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CthisSwipeU3E5__3;
+};
+struct U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* ___U3CU3E4__this;
+	int32_t ___U3CiU3E5__1;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CthisSwipeU3E5__2;
+};
+struct U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* ___U3CU3E4__this;
+};
+struct Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34 
+{
+	TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* ___m_Array;
+	int32_t ___m_IndexStart;
+	int32_t ___m_IndexEnd;
+	int32_t ___m_Index;
+};
+struct InlinedArray_1_tFABE06D675C714FC44C09C36D7B9C908690ADEAD 
+{
+	int32_t ___length;
+	Action_1_tA4CC4B05C836AB92F811D67AC960A6ED20CCCB7B* ___firstValue;
+	Action_1U5BU5D_t18C922CAB85EAE463E29566305D718EF64B12A16* ___additionalValues;
+};
+struct InlinedArray_1_t1BB3E1C727E53B8F4342843F1042AFE85C5A70C3 
+{
+	int32_t ___length;
+	Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* ___firstValue;
+	TouchscreenU5BU5D_t73D22E3D2A7039C6C374D75B796C8F83BCA897E3* ___additionalValues;
+};
+struct ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72 
+{
+	TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* ___m_Array;
+	int32_t ___m_StartIndex;
+	int32_t ___m_Length;
+};
+struct Record_t4205712C85C6F00A9F1DC4D23E20F595FCB4F6A4 
+{
+	InputStateHistory_1_tFE6497AA1E7DC5B54CA3C00976576A7E88C77798* ___m_Owner;
+	int32_t ___m_IndexPlusOne;
+	uint32_t ___m_Version;
+};
+struct TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C 
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___itemStack;
+	int32_t ___index;
+	int32_t ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 
+{
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___itemStack;
+	int32_t ___index;
+	float ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C 
+{
+	TMP_ColorGradientU5BU5D_t2F65E8C42F268DFF33BB1392D94BCF5B5087308A* ___itemStack;
+	int32_t ___index;
+	TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB* ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 
+{
+	int32_t ___m_Name;
+	int32_t ___m_Path;
+	int32_t ___m_FullPath;
+	float ___m_NormalizedTime;
+	float ___m_Length;
+	float ___m_Speed;
+	float ___m_SpeedMultiplier;
+	int32_t ___m_Tag;
+	int32_t ___m_Loop;
+};
+struct BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948 
+{
+	String_t* ___U3CLargeIconU3Ek__BackingField;
+	String_t* ___U3CPictureU3Ek__BackingField;
+	String_t* ___U3CContentTitleU3Ek__BackingField;
+	String_t* ___U3CContentDescriptionU3Ek__BackingField;
+	String_t* ___U3CSummaryTextU3Ek__BackingField;
+	bool ___U3CShowWhenCollapsedU3Ek__BackingField;
+};
+struct BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948_marshaled_pinvoke
+{
+	char* ___U3CLargeIconU3Ek__BackingField;
+	char* ___U3CPictureU3Ek__BackingField;
+	char* ___U3CContentTitleU3Ek__BackingField;
+	char* ___U3CContentDescriptionU3Ek__BackingField;
+	char* ___U3CSummaryTextU3Ek__BackingField;
+	int32_t ___U3CShowWhenCollapsedU3Ek__BackingField;
+};
+struct BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948_marshaled_com
+{
+	Il2CppChar* ___U3CLargeIconU3Ek__BackingField;
+	Il2CppChar* ___U3CPictureU3Ek__BackingField;
+	Il2CppChar* ___U3CContentTitleU3Ek__BackingField;
+	Il2CppChar* ___U3CContentDescriptionU3Ek__BackingField;
+	Il2CppChar* ___U3CSummaryTextU3Ek__BackingField;
+	int32_t ___U3CShowWhenCollapsedU3Ek__BackingField;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___rgba;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___rgba_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			uint8_t ___r;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			uint8_t ___r_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___g_OffsetPadding[1];
+			uint8_t ___g;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___g_OffsetPadding_forAlignmentOnly[1];
+			uint8_t ___g_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___b_OffsetPadding[2];
+			uint8_t ___b;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___b_OffsetPadding_forAlignmentOnly[2];
+			uint8_t ___b_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___a_OffsetPadding[3];
+			uint8_t ___a;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___a_OffsetPadding_forAlignmentOnly[3];
+			uint8_t ___a_forAlignmentOnly;
+		};
+	};
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	uint64_t ____dateData;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			int32_t ___m_Data;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[4];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B 
+{
+	int32_t ___index;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___spriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	bool ___isDefaultMaterial;
+	bool ___isFallbackMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___fallbackMaterial;
+	float ___padding;
+	int32_t ___referenceCount;
+};
+struct MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B_marshaled_pinvoke
+{
+	int32_t ___index;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___spriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___isDefaultMaterial;
+	int32_t ___isFallbackMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___fallbackMaterial;
+	float ___padding;
+	int32_t ___referenceCount;
+};
+struct MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B_marshaled_com
+{
+	int32_t ___index;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___spriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___isDefaultMaterial;
+	int32_t ___isFallbackMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___fallbackMaterial;
+	float ___padding;
+	int32_t ___referenceCount;
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 
+{
+	float ___m00;
+	float ___m10;
+	float ___m20;
+	float ___m30;
+	float ___m01;
+	float ___m11;
+	float ___m21;
+	float ___m31;
+	float ___m02;
+	float ___m12;
+	float ___m22;
+	float ___m32;
+	float ___m03;
+	float ___m13;
+	float ___m23;
+	float ___m33;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D 
+{
+	float ___m_XMin;
+	float ___m_YMin;
+	float ___m_Width;
+	float ___m_Height;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC 
+{
+	uint8_t ___bold;
+	uint8_t ___italic;
+	uint8_t ___underline;
+	uint8_t ___strikethrough;
+	uint8_t ___highlight;
+	uint8_t ___superscript;
+	uint8_t ___subscript;
+	uint8_t ___uppercase;
+	uint8_t ___lowercase;
+	uint8_t ___smallcaps;
+};
+struct TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 
+{
+	float ___m_Left;
+	float ___m_Right;
+	float ___m_Top;
+	float ___m_Bottom;
+};
+struct TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A 
+{
+	int64_t ____ticks;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	float ___m_Seconds;
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	float ___m_Seconds;
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	float ___m_Seconds;
+};
+struct SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777 
+{
+	TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* ___character;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___materialIndex;
+};
+struct SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777_marshaled_pinvoke
+{
+	TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* ___character;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___materialIndex;
+};
+struct SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777_marshaled_com
+{
+	TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* ___character;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___fontAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___materialIndex;
+};
+struct TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361 
+{
+	UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* ___m_Array;
+	int32_t ___m_Index;
+};
+struct TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___m_Array;
+	int32_t ___m_Index;
+};
+struct TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361_marshaled_com
+{
+	Il2CppSafeArray* ___m_Array;
+	int32_t ___m_Index;
+};
+struct CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B 
+{
+	bool ___m_CannotMutateCallbacksArray;
+	InlinedArray_1_tFABE06D675C714FC44C09C36D7B9C908690ADEAD ___m_Callbacks;
+	InlinedArray_1_tFABE06D675C714FC44C09C36D7B9C908690ADEAD ___m_CallbacksToAdd;
+	InlinedArray_1_tFABE06D675C714FC44C09C36D7B9C908690ADEAD ___m_CallbacksToRemove;
+};
+struct Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F 
+{
+	bool ___hasValue;
+	BigPictureStyle_t06EB848EE24FCB075EC4C8C1583A16CA1F454948 ___value;
+};
+struct TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 
+{
+	Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259* ___itemStack;
+	int32_t ___index;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 
+{
+	MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* ___itemStack;
+	int32_t ___index;
+	MaterialReference_tFD98FFFBBDF168028E637446C6676507186F4D0B ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct ColorMode_tA7A815AAB9F175EFBA0AE0814E55728432A880BF 
+{
+	int32_t ___value__;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	intptr_t ___m_Ptr;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+};
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	intptr_t ___m_Ptr;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___min;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___max;
+};
+struct FontStyles_t9E611EE6BBE6E192A73EAFF7872596517C527FF5 
+{
+	int32_t ___value__;
+};
+struct FontWeight_tA2585C0A73B70D31CE71E7843149098A5E16BC80 
+{
+	int32_t ___value__;
+};
+struct GroupAlertBehaviours_tC857504ABF5835A6033C1A8345A49C092389F237 
+{
+	int32_t ___value__;
+};
+struct HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B 
+{
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___color;
+	TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 ___padding;
+};
+struct HorizontalAlignmentOptions_tCC21260E9FBEC656BA7783643ED5F44AFF7955A1 
+{
+	int32_t ___value__;
+};
+struct Importance_tD55C9582B7EC0BCFC93E0ED83E92CF0D31492631 
+{
+	int32_t ___value__;
+};
+struct InputUpdateType_t31A66F5342D924983382FA675EF78007C04EC590 
+{
+	int32_t ___value__;
+};
+struct LockScreenVisibility_t80C35F9A0D54445669ED43A50B9F1F9A81F48179 
+{
+	int32_t ___value__;
+};
+struct NotificationStyle_t7BFBE5D9ABF0BA0CF5D1576511438DB9FBF38548 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD 
+{
+	intptr_t ___m_Ptr;
+};
+struct SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Value;
+};
+struct TMP_TextElementType_t51EE6662436732F22C6B599F5757B7F35F706342 
+{
+	int32_t ___value__;
+};
+struct TextAlignmentOptions_tF3FA9020F7E2AF1A48660044540254009A22EF01 
+{
+	int32_t ___value__;
+};
+struct TextOverflowModes_t7DCCD00C16E3223CE50CDDCC53F785C0405BE203 
+{
+	int32_t ___value__;
+};
+struct TextRenderFlags_tE023FF398ECFE57A1DBC6FD2A1AF4AE9620F6E1C 
+{
+	int32_t ___value__;
+};
+struct TextWrappingModes_t982BC65D6DA703E73C04B99286285ECD3DDF207E 
+{
+	int32_t ___value__;
+};
+struct TextureMappingOptions_t0E1A47C529DEB45A875486256E7026E97C940DAE 
+{
+	int32_t ___value__;
+};
+struct Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 
+{
+	Finger_t0E27A005E4B818F9D0078D69AF2B22649DDD4C6A* ___m_Finger;
+	Record_t4205712C85C6F00A9F1DC4D23E20F595FCB4F6A4 ___m_TouchRecord;
+};
+struct Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_marshaled_pinvoke
+{
+	Finger_t0E27A005E4B818F9D0078D69AF2B22649DDD4C6A* ___m_Finger;
+	Record_t4205712C85C6F00A9F1DC4D23E20F595FCB4F6A4 ___m_TouchRecord;
+};
+struct Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_marshaled_com
+{
+	Finger_t0E27A005E4B818F9D0078D69AF2B22649DDD4C6A* ___m_Finger;
+	Record_t4205712C85C6F00A9F1DC4D23E20F595FCB4F6A4 ___m_TouchRecord;
+};
+struct VertexGradient_t2C057B53C0EA6E987C2B7BAB0305E686DA1C9A8F 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___topLeft;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___topRight;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___bottomLeft;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___bottomRight;
+};
+struct VertexSortingOrder_t95B7AEDBDCAACC3459B6476E5CCC594A6422FFA8 
+{
+	int32_t ___value__;
+};
+struct VerticalAlignmentOptions_tCEF70AF60282B71AEEE14D51253CE6A61E72D855 
+{
+	int32_t ___value__;
+};
+struct UpdateMode_tCD49766B755C4CD8E1F2DE8D57798DAC2C5CBF32 
+{
+	int32_t ___value__;
+};
+struct TextInputSources_t41387D6C9CB16E60390F47A15AEB8185BE966D26 
+{
+	int32_t ___value__;
+};
+struct TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 
+{
+	FontWeightU5BU5D_t2A406B5BAB0DD0F06E7F1773DB062E4AF98067BA* ___itemStack;
+	int32_t ___index;
+	int32_t ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D 
+{
+	HighlightStateU5BU5D_tA878A0AF1F4F52882ACD29515AADC277EE135622* ___itemStack;
+	int32_t ___index;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 
+{
+	HorizontalAlignmentOptionsU5BU5D_t4D185662282BFB910D8B9A8199E91578E9422658* ___itemStack;
+	int32_t ___index;
+	int32_t ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 
+{
+	String_t* ___U3CTitleU3Ek__BackingField;
+	String_t* ___U3CTextU3Ek__BackingField;
+	String_t* ___U3CSmallIconU3Ek__BackingField;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CFireTimeU3Ek__BackingField;
+	String_t* ___U3CLargeIconU3Ek__BackingField;
+	int32_t ___U3CStyleU3Ek__BackingField;
+	int32_t ___U3CNumberU3Ek__BackingField;
+	bool ___U3CShouldAutoCancelU3Ek__BackingField;
+	bool ___U3CUsesStopwatchU3Ek__BackingField;
+	String_t* ___U3CGroupU3Ek__BackingField;
+	bool ___U3CGroupSummaryU3Ek__BackingField;
+	int32_t ___U3CGroupAlertBehaviourU3Ek__BackingField;
+	String_t* ___U3CSortKeyU3Ek__BackingField;
+	String_t* ___U3CIntentDataU3Ek__BackingField;
+	bool ___U3CShowTimestampU3Ek__BackingField;
+	bool ___U3CShowCustomTimestampU3Ek__BackingField;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___m_RepeatInterval;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___m_CustomTimestamp;
+	bool ___m_SilentInForeground;
+	Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F ___m_BigPictureStyle;
+};
+struct AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18_marshaled_pinvoke
+{
+	char* ___U3CTitleU3Ek__BackingField;
+	char* ___U3CTextU3Ek__BackingField;
+	char* ___U3CSmallIconU3Ek__BackingField;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CFireTimeU3Ek__BackingField;
+	char* ___U3CLargeIconU3Ek__BackingField;
+	int32_t ___U3CStyleU3Ek__BackingField;
+	int32_t ___U3CNumberU3Ek__BackingField;
+	int32_t ___U3CShouldAutoCancelU3Ek__BackingField;
+	int32_t ___U3CUsesStopwatchU3Ek__BackingField;
+	char* ___U3CGroupU3Ek__BackingField;
+	int32_t ___U3CGroupSummaryU3Ek__BackingField;
+	int32_t ___U3CGroupAlertBehaviourU3Ek__BackingField;
+	char* ___U3CSortKeyU3Ek__BackingField;
+	char* ___U3CIntentDataU3Ek__BackingField;
+	int32_t ___U3CShowTimestampU3Ek__BackingField;
+	int32_t ___U3CShowCustomTimestampU3Ek__BackingField;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___m_RepeatInterval;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___m_CustomTimestamp;
+	int32_t ___m_SilentInForeground;
+	Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F ___m_BigPictureStyle;
+};
+struct AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18_marshaled_com
+{
+	Il2CppChar* ___U3CTitleU3Ek__BackingField;
+	Il2CppChar* ___U3CTextU3Ek__BackingField;
+	Il2CppChar* ___U3CSmallIconU3Ek__BackingField;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CFireTimeU3Ek__BackingField;
+	Il2CppChar* ___U3CLargeIconU3Ek__BackingField;
+	int32_t ___U3CStyleU3Ek__BackingField;
+	int32_t ___U3CNumberU3Ek__BackingField;
+	int32_t ___U3CShouldAutoCancelU3Ek__BackingField;
+	int32_t ___U3CUsesStopwatchU3Ek__BackingField;
+	Il2CppChar* ___U3CGroupU3Ek__BackingField;
+	int32_t ___U3CGroupSummaryU3Ek__BackingField;
+	int32_t ___U3CGroupAlertBehaviourU3Ek__BackingField;
+	Il2CppChar* ___U3CSortKeyU3Ek__BackingField;
+	Il2CppChar* ___U3CIntentDataU3Ek__BackingField;
+	int32_t ___U3CShowTimestampU3Ek__BackingField;
+	int32_t ___U3CShowCustomTimestampU3Ek__BackingField;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___m_RepeatInterval;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___m_CustomTimestamp;
+	int32_t ___m_SilentInForeground;
+	Nullable_1_t205AC5F81B295644EF141E6849012ECD7E78282F ___m_BigPictureStyle;
+};
+struct AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC 
+{
+	String_t* ___U3CIdU3Ek__BackingField;
+	String_t* ___U3CNameU3Ek__BackingField;
+	String_t* ___U3CDescriptionU3Ek__BackingField;
+	String_t* ___U3CGroupU3Ek__BackingField;
+	int32_t ___U3CImportanceU3Ek__BackingField;
+	bool ___U3CCanBypassDndU3Ek__BackingField;
+	bool ___U3CCanShowBadgeU3Ek__BackingField;
+	bool ___U3CEnableLightsU3Ek__BackingField;
+	bool ___U3CEnableVibrationU3Ek__BackingField;
+	Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___U3CVibrationPatternU3Ek__BackingField;
+	int32_t ___U3CLockScreenVisibilityU3Ek__BackingField;
+};
+struct AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC_marshaled_pinvoke
+{
+	char* ___U3CIdU3Ek__BackingField;
+	char* ___U3CNameU3Ek__BackingField;
+	char* ___U3CDescriptionU3Ek__BackingField;
+	char* ___U3CGroupU3Ek__BackingField;
+	int32_t ___U3CImportanceU3Ek__BackingField;
+	int32_t ___U3CCanBypassDndU3Ek__BackingField;
+	int32_t ___U3CCanShowBadgeU3Ek__BackingField;
+	int32_t ___U3CEnableLightsU3Ek__BackingField;
+	int32_t ___U3CEnableVibrationU3Ek__BackingField;
+	Il2CppSafeArray* ___U3CVibrationPatternU3Ek__BackingField;
+	int32_t ___U3CLockScreenVisibilityU3Ek__BackingField;
+};
+struct AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC_marshaled_com
+{
+	Il2CppChar* ___U3CIdU3Ek__BackingField;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+	Il2CppChar* ___U3CDescriptionU3Ek__BackingField;
+	Il2CppChar* ___U3CGroupU3Ek__BackingField;
+	int32_t ___U3CImportanceU3Ek__BackingField;
+	int32_t ___U3CCanBypassDndU3Ek__BackingField;
+	int32_t ___U3CCanShowBadgeU3Ek__BackingField;
+	int32_t ___U3CEnableLightsU3Ek__BackingField;
+	int32_t ___U3CEnableVibrationU3Ek__BackingField;
+	Il2CppSafeArray* ___U3CVibrationPatternU3Ek__BackingField;
+	int32_t ___U3CLockScreenVisibilityU3Ek__BackingField;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 ___m_Handle;
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 
+{
+	int32_t ___controlCharacterCount;
+	int32_t ___characterCount;
+	int32_t ___visibleCharacterCount;
+	int32_t ___spaceCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___wordCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharacterIndex;
+	float ___length;
+	float ___lineHeight;
+	float ___ascender;
+	float ___baseline;
+	float ___descender;
+	float ___maxAdvance;
+	float ___width;
+	float ___marginLeft;
+	float ___marginRight;
+	int32_t ___alignment;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___lineExtents;
+};
+struct FingerAndTouchState_tC0A8EFA38A7428736E11195294EA7F6E1BA8F82D 
+{
+	int32_t ___updateMask;
+	FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F* ___fingers;
+	FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F* ___activeFingers;
+	TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* ___activeTouches;
+	int32_t ___activeFingerCount;
+	int32_t ___activeTouchCount;
+	int32_t ___totalFingerCount;
+	uint32_t ___lastId;
+	bool ___haveBuiltActiveTouches;
+	bool ___haveActiveTouchesNeedingRefreshNextUpdate;
+	InputStateHistory_1_tFE6497AA1E7DC5B54CA3C00976576A7E88C77798* ___activeTouchState;
+};
+struct FingerAndTouchState_tC0A8EFA38A7428736E11195294EA7F6E1BA8F82D_marshaled_pinvoke
+{
+	int32_t ___updateMask;
+	FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F* ___fingers;
+	FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F* ___activeFingers;
+	Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_marshaled_pinvoke* ___activeTouches;
+	int32_t ___activeFingerCount;
+	int32_t ___activeTouchCount;
+	int32_t ___totalFingerCount;
+	uint32_t ___lastId;
+	int32_t ___haveBuiltActiveTouches;
+	int32_t ___haveActiveTouchesNeedingRefreshNextUpdate;
+	InputStateHistory_1_tFE6497AA1E7DC5B54CA3C00976576A7E88C77798* ___activeTouchState;
+};
+struct FingerAndTouchState_tC0A8EFA38A7428736E11195294EA7F6E1BA8F82D_marshaled_com
+{
+	int32_t ___updateMask;
+	FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F* ___fingers;
+	FingerU5BU5D_t7D581BC6C3943F4482AA079AE68BBE33F3E58D7F* ___activeFingers;
+	Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_marshaled_com* ___activeTouches;
+	int32_t ___activeFingerCount;
+	int32_t ___activeTouchCount;
+	int32_t ___totalFingerCount;
+	uint32_t ___lastId;
+	int32_t ___haveBuiltActiveTouches;
+	int32_t ___haveActiveTouchesNeedingRefreshNextUpdate;
+	InputStateHistory_1_tFE6497AA1E7DC5B54CA3C00976576A7E88C77798* ___activeTouchState;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A 
+{
+	int32_t ___previous_WordBreak;
+	int32_t ___total_CharacterCount;
+	int32_t ___visible_CharacterCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___visible_SpriteCount;
+	int32_t ___visible_LinkCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharIndex;
+	int32_t ___lineNumber;
+	float ___maxCapHeight;
+	float ___maxAscender;
+	float ___maxDescender;
+	float ___startOfLineAscender;
+	float ___maxLineAscender;
+	float ___maxLineDescender;
+	float ___pageAscender;
+	int32_t ___horizontalAlignment;
+	float ___marginLeft;
+	float ___marginRight;
+	float ___xAdvance;
+	float ___preferredWidth;
+	float ___preferredHeight;
+	float ___renderedWidth;
+	float ___renderedHeight;
+	float ___previousLineScale;
+	int32_t ___wordCount;
+	int32_t ___fontStyle;
+	int32_t ___italicAngle;
+	float ___fontScaleMultiplier;
+	float ___currentFontSize;
+	float ___baselineOffset;
+	float ___lineOffset;
+	bool ___isDrivenLineSpacing;
+	int32_t ___lastBaseGlyphIndex;
+	float ___cSpace;
+	float ___mSpace;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___textInfo;
+	TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 ___lineInfo;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___vertexColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___highlightState;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___basicStyleStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___italicAngleStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___strikethroughColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___highlightColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___highlightStateStack;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___colorGradientStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___sizeStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___indentStack;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___fontWeightStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___styleStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___baselineStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___actionStack;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___materialReferenceStack;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___lineJustificationStack;
+	int32_t ___spriteAnimationID;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___currentFontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___currentSpriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___currentMaterial;
+	int32_t ___currentMaterialIndex;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___meshExtents;
+	bool ___tagNoParsing;
+	bool ___isNonBreakingSpace;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___fxRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fxScale;
+};
+struct WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A_marshaled_pinvoke
+{
+	int32_t ___previous_WordBreak;
+	int32_t ___total_CharacterCount;
+	int32_t ___visible_CharacterCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___visible_SpriteCount;
+	int32_t ___visible_LinkCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharIndex;
+	int32_t ___lineNumber;
+	float ___maxCapHeight;
+	float ___maxAscender;
+	float ___maxDescender;
+	float ___startOfLineAscender;
+	float ___maxLineAscender;
+	float ___maxLineDescender;
+	float ___pageAscender;
+	int32_t ___horizontalAlignment;
+	float ___marginLeft;
+	float ___marginRight;
+	float ___xAdvance;
+	float ___preferredWidth;
+	float ___preferredHeight;
+	float ___renderedWidth;
+	float ___renderedHeight;
+	float ___previousLineScale;
+	int32_t ___wordCount;
+	int32_t ___fontStyle;
+	int32_t ___italicAngle;
+	float ___fontScaleMultiplier;
+	float ___currentFontSize;
+	float ___baselineOffset;
+	float ___lineOffset;
+	int32_t ___isDrivenLineSpacing;
+	int32_t ___lastBaseGlyphIndex;
+	float ___cSpace;
+	float ___mSpace;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___textInfo;
+	TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 ___lineInfo;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___vertexColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___highlightState;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___basicStyleStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___italicAngleStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___strikethroughColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___highlightColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___highlightStateStack;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___colorGradientStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___sizeStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___indentStack;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___fontWeightStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___styleStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___baselineStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___actionStack;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___materialReferenceStack;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___lineJustificationStack;
+	int32_t ___spriteAnimationID;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___currentFontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___currentSpriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___currentMaterial;
+	int32_t ___currentMaterialIndex;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___meshExtents;
+	int32_t ___tagNoParsing;
+	int32_t ___isNonBreakingSpace;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___fxRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fxScale;
+};
+struct WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A_marshaled_com
+{
+	int32_t ___previous_WordBreak;
+	int32_t ___total_CharacterCount;
+	int32_t ___visible_CharacterCount;
+	int32_t ___visibleSpaceCount;
+	int32_t ___visible_SpriteCount;
+	int32_t ___visible_LinkCount;
+	int32_t ___firstCharacterIndex;
+	int32_t ___firstVisibleCharacterIndex;
+	int32_t ___lastCharacterIndex;
+	int32_t ___lastVisibleCharIndex;
+	int32_t ___lineNumber;
+	float ___maxCapHeight;
+	float ___maxAscender;
+	float ___maxDescender;
+	float ___startOfLineAscender;
+	float ___maxLineAscender;
+	float ___maxLineDescender;
+	float ___pageAscender;
+	int32_t ___horizontalAlignment;
+	float ___marginLeft;
+	float ___marginRight;
+	float ___xAdvance;
+	float ___preferredWidth;
+	float ___preferredHeight;
+	float ___renderedWidth;
+	float ___renderedHeight;
+	float ___previousLineScale;
+	int32_t ___wordCount;
+	int32_t ___fontStyle;
+	int32_t ___italicAngle;
+	float ___fontScaleMultiplier;
+	float ___currentFontSize;
+	float ___baselineOffset;
+	float ___lineOffset;
+	int32_t ___isDrivenLineSpacing;
+	int32_t ___lastBaseGlyphIndex;
+	float ___cSpace;
+	float ___mSpace;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___textInfo;
+	TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 ___lineInfo;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___vertexColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___highlightState;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___basicStyleStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___italicAngleStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___strikethroughColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___highlightColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___highlightStateStack;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___colorGradientStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___sizeStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___indentStack;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___fontWeightStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___styleStack;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___baselineStack;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___actionStack;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___materialReferenceStack;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___lineJustificationStack;
+	int32_t ___spriteAnimationID;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___currentFontAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___currentSpriteAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___currentMaterial;
+	int32_t ___currentMaterialIndex;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___meshExtents;
+	int32_t ___tagNoParsing;
+	int32_t ___isNonBreakingSpace;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___fxRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___fxScale;
+};
+struct GlobalState_tFDD5D3FE93083EE02E4E8987E61A5D7D5F5CE61A 
+{
+	InlinedArray_1_t1BB3E1C727E53B8F4342843F1042AFE85C5A70C3 ___touchscreens;
+	int32_t ___historyLengthPerFinger;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerDown;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerMove;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerUp;
+	int32_t ___enhancedTouchEnabled;
+	int32_t ___enhancedTouchUpdateMode;
+	FingerAndTouchState_tC0A8EFA38A7428736E11195294EA7F6E1BA8F82D ___playerState;
+};
+struct GlobalState_tFDD5D3FE93083EE02E4E8987E61A5D7D5F5CE61A_marshaled_pinvoke
+{
+	InlinedArray_1_t1BB3E1C727E53B8F4342843F1042AFE85C5A70C3 ___touchscreens;
+	int32_t ___historyLengthPerFinger;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerDown;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerMove;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerUp;
+	int32_t ___enhancedTouchEnabled;
+	int32_t ___enhancedTouchUpdateMode;
+	FingerAndTouchState_tC0A8EFA38A7428736E11195294EA7F6E1BA8F82D_marshaled_pinvoke ___playerState;
+};
+struct GlobalState_tFDD5D3FE93083EE02E4E8987E61A5D7D5F5CE61A_marshaled_com
+{
+	InlinedArray_1_t1BB3E1C727E53B8F4342843F1042AFE85C5A70C3 ___touchscreens;
+	int32_t ___historyLengthPerFinger;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerDown;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerMove;
+	CallbackArray_1_t1F5839E457B3AE192D38F0A2463CAB97DA96B96B ___onFingerUp;
+	int32_t ___enhancedTouchEnabled;
+	int32_t ___enhancedTouchUpdateMode;
+	FingerAndTouchState_tC0A8EFA38A7428736E11195294EA7F6E1BA8F82D_marshaled_com ___playerState;
+};
+struct TMP_TextProcessingStack_1_t2DDA00FFC64AF6E3AFD475AB2086D16C34787E0F 
+{
+	WordWrapStateU5BU5D_t473D59C9DBCC949CE72EF1EB471CBA152A6CEAC9* ___itemStack;
+	int32_t ___index;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_DefaultItem;
+	int32_t ___m_Capacity;
+	int32_t ___m_RolloverSize;
+	int32_t ___m_Count;
+};
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___clickableList;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___playerTouch;
+	bool ___GameOver;
+};
+struct GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___score;
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* ___finalScore;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___playerTouch;
+};
+struct GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___playerTouch;
+	int32_t ___score;
+	bool ___GameOver;
+};
+struct OnCloseNotification_t36DEC131EA3391FF3B500E2DC82095F8E308ADB2  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct PauseManager_t84975A438A2233D672703B683A1E557962911022  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___pauseUI;
+};
+struct PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___score;
+	bool ___GameOver;
+	bool ___isPaused;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___completion;
+	PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* ___poolerRegularTaps;
+	PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* ___poolerDoubleTaps;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___DoubleTap;
+	SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* ___Swiper;
+};
+struct PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___doubleTapArea;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___poolDoubleTaps;
+	int32_t ___spawnedTotal;
+	int32_t ___pooledTotal;
+};
+struct PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___regularTapArea;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___poolRegularTaps;
+	int32_t ___spawnedTotal;
+	int32_t ___pooledTotal;
+};
+struct RestartButton_tE31C42DA1E529C34261F9515F4B3BA17B88C8327  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct ScoreManager_t86D4A06D4B38717B8C529883F37DA25BA5750F39  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___score;
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* ___scoreDisplay;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___playerTouch;
+};
+struct StartButton_tF8F6A56061EF51B26F82FD5C23D529D030248545  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___swipePartList;
+};
+struct TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	bool ___m_SkipLayoutUpdate;
+	bool ___m_SkipMaterialUpdate;
+	bool ___m_RaycastTarget;
+	bool ___m_RaycastTargetCache;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_RaycastPadding;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_RectTransform;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_CanvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_Canvas;
+	bool ___m_VertsDirty;
+	bool ___m_MaterialDirty;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyLayoutCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyVertsCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyMaterialCallback;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_CachedMesh;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_CachedUvs;
+	TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4* ___m_ColorTweenRunner;
+	bool ___U3CuseLegacyMeshGenerationU3Ek__BackingField;
+};
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E  : public Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931
+{
+	bool ___m_ShouldRecalculateStencil;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_MaskMaterial;
+	RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670* ___m_ParentMask;
+	bool ___m_Maskable;
+	bool ___m_IsMaskingGraphic;
+	bool ___m_IncludeForMasking;
+	CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___m_OnCullStateChanged;
+	bool ___m_ShouldRecalculate;
+	int32_t ___m_StencilValue;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_Corners;
+};
+struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	String_t* ___m_text;
+	bool ___m_IsTextBackingStringDirty;
+	RuntimeObject* ___m_TextPreprocessor;
+	bool ___m_isRightToLeft;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___m_fontAsset;
+	TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___m_currentFontAsset;
+	bool ___m_isSDFShader;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_sharedMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_currentMaterial;
+	int32_t ___m_currentMaterialIndex;
+	MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* ___m_fontSharedMaterials;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_fontMaterial;
+	MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* ___m_fontMaterials;
+	bool ___m_isMaterialDirty;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_fontColor32;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_fontColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_underlineColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_strikethroughColor;
+	HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B ___m_HighlightState;
+	bool ___m_ConvertToLinearSpace;
+	bool ___m_enableVertexGradient;
+	int32_t ___m_colorMode;
+	VertexGradient_t2C057B53C0EA6E987C2B7BAB0305E686DA1C9A8F ___m_fontColorGradient;
+	TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB* ___m_fontColorGradientPreset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___m_spriteAsset;
+	bool ___m_tintAllSprites;
+	bool ___m_tintSprite;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_spriteColor;
+	TMP_StyleSheet_t70C71699F5CB2D855C361DBB78A44C901236C859* ___m_StyleSheet;
+	TMP_Style_tA9E5B1B35EBFE24EF980CEA03251B638282E120C* ___m_TextStyle;
+	int32_t ___m_TextStyleHashCode;
+	bool ___m_overrideHtmlColors;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_faceColor;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_outlineColor;
+	float ___m_outlineWidth;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_currentEnvMapRotation;
+	bool ___m_hasEnvMapProperty;
+	float ___m_fontSize;
+	float ___m_currentFontSize;
+	float ___m_fontSizeBase;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___m_sizeStack;
+	int32_t ___m_fontWeight;
+	int32_t ___m_FontWeightInternal;
+	TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4 ___m_FontWeightStack;
+	bool ___m_enableAutoSizing;
+	float ___m_maxFontSize;
+	float ___m_minFontSize;
+	int32_t ___m_AutoSizeIterationCount;
+	int32_t ___m_AutoSizeMaxIterationCount;
+	bool ___m_IsAutoSizePointSizeSet;
+	float ___m_fontSizeMin;
+	float ___m_fontSizeMax;
+	int32_t ___m_fontStyle;
+	int32_t ___m_FontStyleInternal;
+	TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC ___m_fontStyleStack;
+	bool ___m_isUsingBold;
+	int32_t ___m_HorizontalAlignment;
+	int32_t ___m_VerticalAlignment;
+	int32_t ___m_textAlignment;
+	int32_t ___m_lineJustification;
+	TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0 ___m_lineJustificationStack;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_textContainerLocalCorners;
+	float ___m_characterSpacing;
+	float ___m_cSpacing;
+	float ___m_monoSpacing;
+	bool ___m_duoSpace;
+	float ___m_characterHorizontalScale;
+	float ___m_wordSpacing;
+	float ___m_lineSpacing;
+	float ___m_lineSpacingDelta;
+	float ___m_lineHeight;
+	bool ___m_IsDrivenLineSpacing;
+	float ___m_lineSpacingMax;
+	float ___m_paragraphSpacing;
+	float ___m_charWidthMaxAdj;
+	float ___m_charWidthAdjDelta;
+	int32_t ___m_TextWrappingMode;
+	bool ___m_isCharacterWrappingEnabled;
+	bool ___m_isNonBreakingSpace;
+	bool ___m_isIgnoringAlignment;
+	float ___m_wordWrappingRatios;
+	int32_t ___m_overflowMode;
+	int32_t ___m_firstOverflowCharacterIndex;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___m_linkedTextComponent;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___parentLinkedComponent;
+	bool ___m_isTextTruncated;
+	bool ___m_enableKerning;
+	int32_t ___m_LastBaseGlyphIndex;
+	List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607* ___m_ActiveFontFeatures;
+	bool ___m_enableExtraPadding;
+	bool ___checkPaddingRequired;
+	bool ___m_isRichText;
+	bool ___m_EmojiFallbackSupport;
+	bool ___m_parseCtrlCharacters;
+	bool ___m_isOverlay;
+	bool ___m_isOrthographic;
+	bool ___m_isCullingEnabled;
+	bool ___m_isMaskingEnabled;
+	bool ___isMaskUpdateRequired;
+	bool ___m_ignoreCulling;
+	int32_t ___m_horizontalMapping;
+	int32_t ___m_verticalMapping;
+	float ___m_uvLineOffset;
+	int32_t ___m_renderMode;
+	int32_t ___m_geometrySortingOrder;
+	bool ___m_IsTextObjectScaleStatic;
+	bool ___m_VertexBufferAutoSizeReduction;
+	int32_t ___m_firstVisibleCharacter;
+	int32_t ___m_maxVisibleCharacters;
+	int32_t ___m_maxVisibleWords;
+	int32_t ___m_maxVisibleLines;
+	bool ___m_useMaxVisibleDescender;
+	int32_t ___m_pageToDisplay;
+	bool ___m_isNewPage;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_margin;
+	float ___m_marginLeft;
+	float ___m_marginRight;
+	float ___m_marginWidth;
+	float ___m_marginHeight;
+	float ___m_width;
+	TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* ___m_textInfo;
+	bool ___m_havePropertiesChanged;
+	bool ___m_isUsingLegacyAnimationComponent;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_transform;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_rectTransform;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_PreviousRectTransformSize;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_PreviousPivotPosition;
+	bool ___U3CautoSizeTextContainerU3Ek__BackingField;
+	bool ___m_autoSizeTextContainer;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_mesh;
+	bool ___m_isVolumetricText;
+	Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* ___OnPreRenderText;
+	TMP_SpriteAnimator_t2E0F016A61CA343E3222FF51E7CF0E53F9F256E4* ___m_spriteAnimator;
+	float ___m_flexibleHeight;
+	float ___m_flexibleWidth;
+	float ___m_minWidth;
+	float ___m_minHeight;
+	float ___m_maxWidth;
+	float ___m_maxHeight;
+	LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A* ___m_LayoutElement;
+	float ___m_preferredWidth;
+	float ___m_RenderedWidth;
+	bool ___m_isPreferredWidthDirty;
+	float ___m_preferredHeight;
+	float ___m_RenderedHeight;
+	bool ___m_isPreferredHeightDirty;
+	bool ___m_isCalculatingPreferredValues;
+	int32_t ___m_layoutPriority;
+	bool ___m_isLayoutDirty;
+	bool ___m_isAwake;
+	bool ___m_isWaitingOnResourceLoad;
+	int32_t ___m_inputSource;
+	float ___m_fontScaleMultiplier;
+	float ___tag_LineIndent;
+	float ___tag_Indent;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___m_indentStack;
+	bool ___tag_NoParsing;
+	bool ___m_isTextLayoutPhase;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_FXRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_FXScale;
+	TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* ___m_TextProcessingArray;
+	int32_t ___m_InternalTextProcessingArraySize;
+	TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* ___m_internalCharacterInfo;
+	int32_t ___m_totalCharacterCount;
+	int32_t ___m_characterCount;
+	int32_t ___m_firstCharacterOfLine;
+	int32_t ___m_firstVisibleCharacterOfLine;
+	int32_t ___m_lastCharacterOfLine;
+	int32_t ___m_lastVisibleCharacterOfLine;
+	int32_t ___m_lineNumber;
+	int32_t ___m_lineVisibleCharacterCount;
+	int32_t ___m_lineVisibleSpaceCount;
+	int32_t ___m_pageNumber;
+	float ___m_PageAscender;
+	float ___m_maxTextAscender;
+	float ___m_maxCapHeight;
+	float ___m_ElementAscender;
+	float ___m_ElementDescender;
+	float ___m_maxLineAscender;
+	float ___m_maxLineDescender;
+	float ___m_startOfLineAscender;
+	float ___m_startOfLineDescender;
+	float ___m_lineOffset;
+	Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 ___m_meshExtents;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___m_htmlColor;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___m_colorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___m_underlineColorStack;
+	TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3 ___m_strikethroughColorStack;
+	TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D ___m_HighlightStateStack;
+	TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB* ___m_colorGradientPreset;
+	TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C ___m_colorGradientStack;
+	bool ___m_colorGradientPresetIsTinted;
+	float ___m_tabSpacing;
+	float ___m_spacing;
+	TMP_TextProcessingStack_1U5BU5D_t08293E0BB072311BB96170F351D1083BCA97B9B2* ___m_TextStyleStacks;
+	int32_t ___m_TextStyleStackDepth;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___m_ItalicAngleStack;
+	int32_t ___m_ItalicAngle;
+	TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C ___m_actionStack;
+	float ___m_padding;
+	float ___m_baselineOffset;
+	TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9 ___m_baselineOffsetStack;
+	float ___m_xAdvance;
+	int32_t ___m_textElementType;
+	TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* ___m_cached_TextElement;
+	SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777 ___m_Ellipsis;
+	SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777 ___m_Underline;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___m_defaultSpriteAsset;
+	TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* ___m_currentSpriteAsset;
+	int32_t ___m_spriteCount;
+	int32_t ___m_spriteIndex;
+	int32_t ___m_spriteAnimationID;
+	bool ___m_ignoreActiveState;
+	TextBackingContainer_t33D1CE628E7B26C45EDAC1D87BEF2DD22A5C6361 ___m_TextBackingArray;
+	DecimalU5BU5D_t93BA0C88FA80728F73B792EE1A5199D0C060B615* ___k_Power;
+};
+struct TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957  : public TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9
+{
+	bool ___m_isRebuildingLayout;
+	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___m_DelayedGraphicRebuild;
+	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___m_DelayedMaterialRebuild;
+	bool ___m_ShouldUpdateCulling;
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___m_ClipRect;
+	bool ___m_ValidRect;
+	Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* ___OnPreRenderText;
+	bool ___m_hasFontAssetChanged;
+	TMP_SubMeshUIU5BU5D_tC77B263183A59A75345C26152457207EAC3BBF29* ___m_subTextObjects;
+	float ___m_previousLossyScaleY;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_RectTransformCorners;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_canvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_canvas;
+	float ___m_CanvasScaleFactor;
+	bool ___m_isFirstAllocation;
+	int32_t ___m_max_characters;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_baseMaterial;
+	bool ___m_isScrollRegionSet;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_maskOffset;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___m_EnvMapMatrix;
+	bool ___m_isRegisteredForEvents;
+	Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* ___materialIndexPairs;
+};
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_StaticFields
+{
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___s_emptyArray;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_StaticFields
+{
+	GlobalState_tFDD5D3FE93083EE02E4E8987E61A5D7D5F5CE61A ___s_GlobalState;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+};
+struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields
+{
+	MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* ___m_materialReferences;
+	Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* ___m_materialReferenceIndexLookup;
+	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___m_materialReferenceStack;
+	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___s_colorWhite;
+	Func_3_tC721DF8CDD07ED66A4833A19A2ED2302608C906C* ___OnFontAssetRequest;
+	Func_3_t6F6D9932638EA1A5A45303C6626C818C25D164E5* ___OnSpriteAssetRequest;
+	MissingCharacterEventCallback_t955241181324E0FEF9A9BDBA400E8780F8979DE6* ___OnMissingCharacter;
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_htmlTag;
+	RichTextTagAttributeU5BU5D_t5816316EFD8F59DBC30B9F88E15828C564E47B6D* ___m_xmlAttribute;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___m_attributeParameterValues;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedWordWrapState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedLineState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedEllipsisState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedLastValidState;
+	WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A ___m_SavedSoftLineBreakState;
+	TMP_TextProcessingStack_1_t2DDA00FFC64AF6E3AFD475AB2086D16C34787E0F ___m_EllipsisInsertionCandidateStack;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ParseTextMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_InsertNewLineMarker;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___k_LargePositiveVector2;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___k_LargeNegativeVector2;
+	float ___k_LargePositiveFloat;
+	float ___k_LargeNegativeFloat;
+	int32_t ___k_LargePositiveInt;
+	int32_t ___k_LargeNegativeInt;
+};
+struct TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957_StaticFields
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_GenerateTextMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_SetArraySizesMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_GenerateTextPhaseIMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ParseMarkupTextMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_CharacterLookupMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleGPOSFeaturesMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_CalculateVerticesPositionMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ComputeTextMetricsMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleVisibleCharacterMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleWhiteSpacesMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleHorizontalLineBreakingMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleVerticalLineBreakingMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_SaveGlyphVertexDataMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ComputeCharacterAdvanceMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleCarriageReturnMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_HandleLineTerminationMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_SavePageInfoMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_SaveTextExtentMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_SaveProcessingStatesMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_GenerateTextPhaseIIMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_GenerateTextPhaseIIIMarker;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34 ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F_gshared (ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C_gshared (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688_gshared (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D_gshared (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Object_Instantiate_TisRuntimeObject_m249A6BA4F2F19C2D3CE217D4D31847DF0EF03EFE_gshared (RuntimeObject* ___0_original, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_rotation, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ClickableSpawner_SpawnClickables_m87BAE271B688FBDF6B407AAEC9E34BB5C6DD2185 (ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, RuntimeObject* ___0_routine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnClickablesU3Ed__4__ctor_m2BBD1E1A37EAAAAA438A3ECF3BE70C7FD8211E37 (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+inline PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+inline void List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_inline (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68 (int32_t ___0_minInclusive, int32_t ___1_maxExclusive, const RuntimeMethod* method) ;
+inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979 (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* (*) (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* __this, float ___0_seconds, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GameObject_FindWithTag_mDF825E000B03F4F3DE9D4F2EBABC96BFA34B62E5 (String_t* ___0_tag, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, String_t* ___0_tag, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_CheckDisable_mB16758EA241E10C6D1E2DD40771FDDC8B0F0094D (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGameOverDelayU3Ed__6__ctor_mA43A21DE264484F2313D0ECFF66AD91F8FFDA881 (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+inline Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 Animator_GetCurrentAnimatorStateInfo_mD5B526FA605F6CFBC31B7DE36740F6AD1E534CAD (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, int32_t ___0_layerIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnimatorStateInfo_IsName_mB936F493D6BDDB9372C8E9D813CE0416B002C4D0 (AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GotClicked_GameOverDelay_m0DEB0934D846B3F3D72924998B0BBE7BB2652C58 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_IsGameOver_m613337F6F7A6C237425C8D48A2ADB735FE1E6885 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Id_mF7C5C0A558A8B0936EAEE02E63FA75D3863491E8_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Name_m7BFE6876244461FD7C31E44737BE531FA1C8D06F_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Importance_mE15044EC9CF9254A9667DEC1212C42162B34A980_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Description_m1FEF9E6977640D864A5A47DFA4B88988E90C3D09_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidNotificationCenter_RegisterNotificationChannel_m3CA615ABEE46287503868C1585FCDF2A60D4C3D2 (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC ___0_channel, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Title_m35F0E43355F04357F2D9331A11704214DAB7A613_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Text_mDED33D1FDAF3BAB04DBFEB2CBD805A2BE91F4AE8_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_SmallIcon_mA6AFEAD07BB549DF80E16532BB43301505E58083_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_LargeIcon_m5E693366C2066AD15EA7B4E451E08491CD81C2EB_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_AddSeconds_mC5FE3FB22A1295CA747746ECE48B9D4A4B6B2E81 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* __this, double ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_FireTime_mF3EF2E73DDC86E2A3C385005F6678DBDFF6BE340_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidNotificationCenter_SendNotification_mFADE76DB5826511F62598D5DDC8982904AAD7684 (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 ___0_notification, String_t* ___1_channelId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331 (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_LoadScene_m0957E62F2A0A0243C79394E5B74E8EFA86BE5ED1 (int32_t ___0_sceneBuildIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnhancedTouchSupport_Enable_mD8F0AC9B4B4DDBCA5EA779F35A5C28394D3FF6CE (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72 Touch_get_activeTouches_m10CB2BE5EC26DB9CF742196282FCF10C090AAD11 (const RuntimeMethod* method) ;
+inline Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34 ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F (ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34 (*) (ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72*, const RuntimeMethod*))ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34*, const RuntimeMethod*))Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C_gshared)(__this, method);
+}
+inline Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688 (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34* __this, const RuntimeMethod* method)
+{
+	return ((  Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 (*) (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34*, const RuntimeMethod*))Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Touch_get_isTap_m48E7409F15259BE6D04C66ADDA71F6037E4AD4B3 (Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Touch_get_tapCount_m06A6261A941A678FAA29419D7B8F07B16EF07F75 (Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Touch_get_screenPosition_mAEBB428F1E62308A2C3E32A56CBEFCA9F7530B03 (Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Camera_ScreenToWorldPoint_m5EA3148F070985EC72127AAC3448D8D6ABE6E7E5 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingDoubleTaps_GetDoubleTap_m56803316F3A1DFC65D9485003300A21A824E4E32 (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_location, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingRegularTaps_GetRegularTap_m783C65B25AA3DA0876A650F5DB080325E7323297 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_location, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Touch_get_isInProgress_mBAB5B9955091386836522092465FD4692100F670 (Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Touch_get_startScreenPosition_mAF62C4C8C812B9E36855A6CB63B8493F8ED3E0C7 (Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks_SwipeRight_mA4ABFB66FF9B9295AE98991679C0DF9118E5D406 (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks_SwipeLeft_mD2116E69B922AF8F019F41BDFC0AA307F4BF5711 (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34*, const RuntimeMethod*))Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D_gshared)(__this, method);
+}
+inline GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D* GameObject_GetComponent_TisGameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D_m33A6CA48284E31C4596D245C06BCC0674DF150EE (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GameObject_get_gameObject_m0878015B8CF7F5D432B583C187725810D27B57DC (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) ;
+inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_original, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_rotation, const RuntimeMethod* method)
+{
+	return ((  GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974, const RuntimeMethod*))Object_Instantiate_TisRuntimeObject_m249A6BA4F2F19C2D3CE217D4D31847DF0EF03EFE_gshared)(___0_original, ___1_position, ___2_rotation, method);
+}
+inline void List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_inline (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingDoubleTaps_SpawnDoubleTaps_m887EECC3F54334DE3DDA47D9462188144F5740E6 (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_doubleTapPrefab, List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___1_pool, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_location, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingRegularTaps_SpawnRegularTaps_mBB134745A3E9E95D8E1E4F3015F60D021F72BA91 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_regularTapPrefab, List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___1_pool, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_location, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeRightU3Ed__2__ctor_m2E2E307E6AC771C8D476A5F9522BCD1AAB3E5E0C (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeLeftU3Ed__3__ctor_mADAC414108626DB8CFBBC9C606A5A1A5A306EAA7 (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SwipeAttacks_DefineSwipeRight_m70052323F7FCE96BC06047EE043A8EEF32FBFF6E (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SwipeAttacks_DefineSwipeLeft_m66957C0AD1ACC131A45CD7A65062432284789A5A (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelfDisableU3Ed__1__ctor_m832C87485B68125E6A28D2E710D2A34419EF960F (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TapAreaDestroy_SelfDisable_mB5625012478B10697816145BDFBD068C233C187A (TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_Normalize_m52526AC1D25ED668DF8A5DE540769FA7D5671FC7 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___0_value, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared)(__this, ___0_item, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72828
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClickableSpawner_Start_mE83651F9E7458620F09465E9733C338E3672534F (ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:19>
+		__this->___GameOver = (bool)0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:22>
+		RuntimeObject* L_0;
+		L_0 = ClickableSpawner_SpawnClickables_m87BAE271B688FBDF6B407AAEC9E34BB5C6DD2185(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1;
+		L_1 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:23>
+		return;
+	}
+}
+// Method Definition Index: 72829
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ClickableSpawner_SpawnClickables_m87BAE271B688FBDF6B407AAEC9E34BB5C6DD2185 (ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* L_0 = (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC*)il2cpp_codegen_object_new(U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC_il2cpp_TypeInfo_var);
+		U3CSpawnClickablesU3Ed__4__ctor_m2BBD1E1A37EAAAAA438A3ECF3BE70C7FD8211E37(L_0, 0, NULL);
+		U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 72830
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClickableSpawner_Update_m46112DC52562C2AD9B1A046A5F95029CB0A6660F (ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:55>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___playerTouch;
+		NullCheck(L_0);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_1;
+		L_1 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_0, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		NullCheck(L_1);
+		bool L_2 = L_1->___GameOver;
+		__this->___GameOver = L_2;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:56>
+		return;
+	}
+}
+// Method Definition Index: 72831
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClickableSpawner__ctor_m87FF652160C4CEAFCB81C7CDCAC664F8F4A93B44 (ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:10>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_0 = (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*)il2cpp_codegen_object_new(List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC(L_0, List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		__this->___clickableList = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___clickableList), (void*)L_0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72832
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnClickablesU3Ed__4__ctor_m2BBD1E1A37EAAAAA438A3ECF3BE70C7FD8211E37 (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 72833
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnClickablesU3Ed__4_System_IDisposable_Dispose_mB2F42AC8113CA3C422EA872C8F1506B9B71B526F (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 72834
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSpawnClickablesU3Ed__4_MoveNext_mA8FB26279E80D6BB2D22E6D2C59D5574C918B734 (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	bool V_3 = false;
+	int32_t G_B13_0 = 0;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_001b;
+			}
+			case 1:
+			{
+				goto IL_001d;
+			}
+			case 2:
+			{
+				goto IL_0022;
+			}
+		}
+	}
+	{
+		goto IL_0027;
+	}
+
+IL_001b:
+	{
+		goto IL_0029;
+	}
+
+IL_001d:
+	{
+		goto IL_00be;
+	}
+
+IL_0022:
+	{
+		goto IL_010e;
+	}
+
+IL_0027:
+	{
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:28>
+		__this->___U3CclickablesU3E5__1 = 0;
+		goto IL_0116;
+	}
+
+IL_003d:
+	{
+		goto IL_00cd;
+	}
+
+IL_0043:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:36>
+		ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* L_2 = __this->___U3CU3E4__this;
+		NullCheck(L_2);
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_3 = L_2->___clickableList;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_inline(L_3, List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		__this->___U3ClistTotalU3E5__2 = L_4;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:37>
+		int32_t L_5 = __this->___U3ClistTotalU3E5__2;
+		int32_t L_6;
+		L_6 = Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68(0, L_5, NULL);
+		__this->___U3CrandomSpotU3E5__3 = L_6;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:38>
+		ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* L_7 = __this->___U3CU3E4__this;
+		NullCheck(L_7);
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_8 = L_7->___clickableList;
+		int32_t L_9 = __this->___U3CrandomSpotU3E5__3;
+		NullCheck(L_8);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
+		L_10 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_8, L_9, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		__this->___U3CspawnThisU3E5__4 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CspawnThisU3E5__4), (void*)L_10);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:41>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = __this->___U3CspawnThisU3E5__4;
+		NullCheck(L_11);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:43>
+		int32_t L_12 = __this->___U3CclickablesU3E5__1;
+		V_1 = L_12;
+		int32_t L_13 = V_1;
+		__this->___U3CclickablesU3E5__1 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:44>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_14 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_14, (0.5f), NULL);
+		__this->___U3CU3E2__current = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_14);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00be:
+	{
+		__this->___U3CU3E1__state = (-1);
+		__this->___U3CspawnThisU3E5__4 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CspawnThisU3E5__4), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
+	}
+
+IL_00cd:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:33>
+		int32_t L_15 = __this->___U3CclickablesU3E5__1;
+		if ((((int32_t)L_15) >= ((int32_t)5)))
+		{
+			goto IL_00e6;
+		}
+	}
+	{
+		ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* L_16 = __this->___U3CU3E4__this;
+		NullCheck(L_16);
+		bool L_17 = L_16->___GameOver;
+		G_B13_0 = ((((int32_t)L_17) == ((int32_t)0))? 1 : 0);
+		goto IL_00e7;
+	}
+
+IL_00e6:
+	{
+		G_B13_0 = 0;
+	}
+
+IL_00e7:
+	{
+		V_2 = (bool)G_B13_0;
+		bool L_18 = V_2;
+		if (L_18)
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:46>
+		__this->___U3CclickablesU3E5__1 = 0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:47>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_19 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_19, (0.800000012f), NULL);
+		__this->___U3CU3E2__current = L_19;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_19);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_010e:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_0116:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:31>
+		ClickableSpawner_tD0F6FACE2C313AA666BA7D6F7744DED85D8026BC* L_20 = __this->___U3CU3E4__this;
+		NullCheck(L_20);
+		bool L_21 = L_20->___GameOver;
+		V_3 = (bool)((((int32_t)L_21) == ((int32_t)0))? 1 : 0);
+		bool L_22 = V_3;
+		if (L_22)
+		{
+			goto IL_003d;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ClickableSpawner.cs:50>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 72835
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnClickablesU3Ed__4_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m1963C9C1045BD71286FF9D09514AB6CE1442034E (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 72836
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnClickablesU3Ed__4_System_Collections_IEnumerator_Reset_mE4018FD091FE0FD8119C7339D0FBAAA50F4B5C0F (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSpawnClickablesU3Ed__4_System_Collections_IEnumerator_Reset_mE4018FD091FE0FD8119C7339D0FBAAA50F4B5C0F_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 72837
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnClickablesU3Ed__4_System_Collections_IEnumerator_get_Current_m4485FCF0C9BA9FEAB4F2DD9FB6EDC9BEDF4A5DFC (U3CSpawnClickablesU3Ed__4_t3BA61945BA2ED489F417C13935406E54C5122CAC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72838
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameComplete_Start_m32DD616B034374B5769BE1BD1AC198986321C45D (GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GameComplete.cs:17>
+		return;
+	}
+}
+// Method Definition Index: 72839
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameComplete_Update_m6E4D110ECC70040895CDD831E8DB80FC2E568D30 (GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* G_B1_1 = NULL;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GameComplete.cs:23>
+		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_0 = __this->___finalScore;
+		int32_t* L_1 = (int32_t*)(&__this->___score);
+		String_t* L_2;
+		L_2 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_1, NULL);
+		String_t* L_3 = L_2;
+		if (L_3)
+		{
+			G_B2_0 = L_3;
+			G_B2_1 = L_0;
+			goto IL_001b;
+		}
+		G_B1_0 = L_3;
+		G_B1_1 = L_0;
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001b:
+	{
+		NullCheck(G_B2_1);
+		VirtualActionInvoker1< String_t* >::Invoke(66, G_B2_1, G_B2_0);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GameComplete.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 72840
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameComplete__ctor_mB2A5F12F567F003E4ABD1084694D76C4CF026FCC (GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72841
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_Start_m3E9A393D045E1E16365B144ECF98FDBCD7FAAA57 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1D077C7487D85D3BEFB5B1F91EF17DD77F7F91BA);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:17>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = GameObject_FindWithTag_mDF825E000B03F4F3DE9D4F2EBABC96BFA34B62E5(_stringLiteral1D077C7487D85D3BEFB5B1F91EF17DD77F7F91BA, NULL);
+		__this->___playerTouch = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerTouch), (void*)L_0);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:18>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___playerTouch;
+		NullCheck(L_1);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_2;
+		L_2 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_1, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___score;
+		__this->___score = L_3;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:19>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___playerTouch;
+		NullCheck(L_4);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_5;
+		L_5 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_4, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		NullCheck(L_5);
+		bool L_6 = L_5->___GameOver;
+		__this->___GameOver = L_6;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:20>
+		return;
+	}
+}
+// Method Definition Index: 72842
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_OnTriggerEnter2D_m2EEB150B6DB86D4C9C82331E6438367C75D04FE1 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral544FB183C7926F8B5D3C4CAFC4B1ACCFA17C79F1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral84C8BF6DDBDDEC3A92AEA77ABF46CD671944B758);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC8BC34ACE98A26F112496A510E34CE10A5665B8E);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF24B3D9A83BDB769F0F68BB28AED40F527504C11);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:25>
+		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = ___0_other;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5(L_0, _stringLiteral84C8BF6DDBDDEC3A92AEA77ABF46CD671944B758, NULL);
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:27>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral544FB183C7926F8B5D3C4CAFC4B1ACCFA17C79F1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:28>
+		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_3 = ___0_other;
+		NullCheck(L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_3, NULL);
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:29>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:30>
+		GotClicked_CheckDisable_mB16758EA241E10C6D1E2DD40771FDDC8B0F0094D(__this, NULL);
+		goto IL_0070;
+	}
+
+IL_0040:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:34>
+		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_6 = ___0_other;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5(L_6, _stringLiteralC8BC34ACE98A26F112496A510E34CE10A5665B8E, NULL);
+		V_1 = L_7;
+		bool L_8 = V_1;
+		if (!L_8)
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:36>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralF24B3D9A83BDB769F0F68BB28AED40F527504C11, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:37>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_9);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:38>
+		GotClicked_CheckDisable_mB16758EA241E10C6D1E2DD40771FDDC8B0F0094D(__this, NULL);
+	}
+
+IL_0070:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:42>
+		return;
+	}
+}
+// Method Definition Index: 72843
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_CheckDisable_mB16758EA241E10C6D1E2DD40771FDDC8B0F0094D (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:46>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_0, NULL);
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:48>
+		int32_t L_3 = __this->___score;
+		__this->___score = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:49>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___playerTouch;
+		NullCheck(L_4);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_5;
+		L_5 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_4, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		int32_t L_6 = __this->___score;
+		NullCheck(L_5);
+		L_5->___score = L_6;
+	}
+
+IL_0039:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:51>
+		return;
+	}
+}
+// Method Definition Index: 72844
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GotClicked_GameOverDelay_m0DEB0934D846B3F3D72924998B0BBE7BB2652C58 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* L_0 = (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA*)il2cpp_codegen_object_new(U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA_il2cpp_TypeInfo_var);
+		U3CGameOverDelayU3Ed__6__ctor_mA43A21DE264484F2313D0ECFF66AD91F8FFDA881(L_0, 0, NULL);
+		U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 72845
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_IsGameOver_m613337F6F7A6C237425C8D48A2ADB735FE1E6885 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7063CB90E9C902DCF902C432FD55998EF877915B);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:63>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_0;
+		L_0 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		NullCheck(L_0);
+		AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 L_1;
+		L_1 = Animator_GetCurrentAnimatorStateInfo_mD5B526FA605F6CFBC31B7DE36740F6AD1E534CAD(L_0, 0, NULL);
+		V_1 = L_1;
+		bool L_2;
+		L_2 = AnimatorStateInfo_IsName_mB936F493D6BDDB9372C8E9D813CE0416B002C4D0((&V_1), _stringLiteral7063CB90E9C902DCF902C432FD55998EF877915B, NULL);
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:65>
+		RuntimeObject* L_4;
+		L_4 = GotClicked_GameOverDelay_m0DEB0934D846B3F3D72924998B0BBE7BB2652C58(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_5;
+		L_5 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_4, NULL);
+	}
+
+IL_002d:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:67>
+		return;
+	}
+}
+// Method Definition Index: 72846
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked_Update_m5CC29F6383F7E3EA70956C993B469FDAC1AF1748 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:72>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___playerTouch;
+		NullCheck(L_0);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_1;
+		L_1 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_0, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		NullCheck(L_1);
+		int32_t L_2 = L_1->___score;
+		__this->___score = L_2;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:73>
+		GotClicked_IsGameOver_m613337F6F7A6C237425C8D48A2ADB735FE1E6885(__this, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:74>
+		return;
+	}
+}
+// Method Definition Index: 72847
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GotClicked__ctor_m38C884A523DD641E7658863C5DD266056485F351 (GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72848
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGameOverDelayU3Ed__6__ctor_mA43A21DE264484F2313D0ECFF66AD91F8FFDA881 (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 72849
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGameOverDelayU3Ed__6_System_IDisposable_Dispose_m9CFE35D7C0DBB544DE84279C9168B1E0C6ADE991 (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 72850
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGameOverDelayU3Ed__6_MoveNext_mBD98A962CA256110B6DDE8A22B2DC17AE10BAA1A (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_0045;
+	}
+
+IL_0016:
+	{
+		return (bool)0;
+	}
+
+IL_0018:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:55>
+		GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* L_3 = __this->___U3CU3E4__this;
+		NullCheck(L_3);
+		L_3->___GameOver = (bool)1;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:56>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (2.0f), NULL);
+		__this->___U3CU3E2__current = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_4);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0045:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:57>
+		GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5->___playerTouch;
+		NullCheck(L_6);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_7;
+		L_7 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_6, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		GotClicked_t74FA440CBD64C8196E4B5565018942E10C551316* L_8 = __this->___U3CU3E4__this;
+		NullCheck(L_8);
+		bool L_9 = L_8->___GameOver;
+		NullCheck(L_7);
+		L_7->___GameOver = L_9;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/GotClicked.cs:58>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 72851
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGameOverDelayU3Ed__6_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mB0ED32BAA5D5044E7251D71C33B05334EAB170A7 (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 72852
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGameOverDelayU3Ed__6_System_Collections_IEnumerator_Reset_m7980D059595DCC3513FE67269B5A0F85927D1D76 (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CGameOverDelayU3Ed__6_System_Collections_IEnumerator_Reset_m7980D059595DCC3513FE67269B5A0F85927D1D76_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 72853
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGameOverDelayU3Ed__6_System_Collections_IEnumerator_get_Current_m7E82B046B6B6E5CFD383349D2B49962D27A5EBE0 (U3CGameOverDelayU3Ed__6_t104CE85CB9DD7D181E7B46748B27D172F26059BA* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72854
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCloseNotification_Start_m6292E974CD162CB8A8FFE605771F6ED4E9893094 (OnCloseNotification_t36DEC131EA3391FF3B500E2DC82095F8E308ADB2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidNotificationCenter_t2CFF9EDE8FB85C6993B260A6A9E6225D384D173A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1B10C0A893C5AE544E442A08AA65C1542235C40F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral290EBB0748839637C59B28BDDBD8C6F10B9A42AA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral332E1E0405F5BE7FDD2E3E5B99FE9192229DF3D2);
+		s_Il2CppMethodInitialized = true;
+	}
+	AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:12>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:13>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:14>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:15>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:16>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:17>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:18>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:19>
+		il2cpp_codegen_initobj((&V_1), sizeof(AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC));
+		AndroidNotificationChannel_set_Id_mF7C5C0A558A8B0936EAEE02E63FA75D3863491E8_inline((&V_1), _stringLiteral290EBB0748839637C59B28BDDBD8C6F10B9A42AA, NULL);
+		AndroidNotificationChannel_set_Name_m7BFE6876244461FD7C31E44737BE531FA1C8D06F_inline((&V_1), _stringLiteral1B10C0A893C5AE544E442A08AA65C1542235C40F, NULL);
+		AndroidNotificationChannel_set_Importance_mE15044EC9CF9254A9667DEC1212C42162B34A980_inline((&V_1), 3, NULL);
+		AndroidNotificationChannel_set_Description_m1FEF9E6977640D864A5A47DFA4B88988E90C3D09_inline((&V_1), _stringLiteral332E1E0405F5BE7FDD2E3E5B99FE9192229DF3D2, NULL);
+		AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC L_0 = V_1;
+		V_0 = L_0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:20>
+		AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC L_1 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(AndroidNotificationCenter_t2CFF9EDE8FB85C6993B260A6A9E6225D384D173A_il2cpp_TypeInfo_var);
+		AndroidNotificationCenter_RegisterNotificationChannel_m3CA615ABEE46287503868C1585FCDF2A60D4C3D2(L_1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:22>
+		return;
+	}
+}
+// Method Definition Index: 72855
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCloseNotification_OnApplicationFocus_m4914C64EDD09A4669A7379B85CD112BD2B99480B (OnCloseNotification_t36DEC131EA3391FF3B500E2DC82095F8E308ADB2* __this, bool ___0_hasFocus, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidNotificationCenter_t2CFF9EDE8FB85C6993B260A6A9E6225D384D173A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral19A6DACF755A0162592FDF052D22866C2C3AF479);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral290EBB0748839637C59B28BDDBD8C6F10B9A42AA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4ABBB55A158BFE3F45205D44CAC9F2255C8F86A1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4FDFDB6D0BCF673BCDC590B2A61B59D820679247);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB69964280F48BC439C9AF4C5F21CC892C8CBF75D);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:26>
+		bool L_0 = ___0_hasFocus;
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:28>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:29>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:30>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:31>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:32>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:33>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:34>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:35>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:36>
+		il2cpp_codegen_initobj((&V_3), sizeof(AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18));
+		AndroidNotification_set_Title_m35F0E43355F04357F2D9331A11704214DAB7A613_inline((&V_3), _stringLiteral4FDFDB6D0BCF673BCDC590B2A61B59D820679247, NULL);
+		AndroidNotification_set_Text_mDED33D1FDAF3BAB04DBFEB2CBD805A2BE91F4AE8_inline((&V_3), _stringLiteralB69964280F48BC439C9AF4C5F21CC892C8CBF75D, NULL);
+		AndroidNotification_set_SmallIcon_mA6AFEAD07BB549DF80E16532BB43301505E58083_inline((&V_3), _stringLiteral4ABBB55A158BFE3F45205D44CAC9F2255C8F86A1, NULL);
+		AndroidNotification_set_LargeIcon_m5E693366C2066AD15EA7B4E451E08491CD81C2EB_inline((&V_3), _stringLiteral19A6DACF755A0162592FDF052D22866C2C3AF479, NULL);
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_2;
+		L_2 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
+		V_4 = L_2;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_3;
+		L_3 = DateTime_AddSeconds_mC5FE3FB22A1295CA747746ECE48B9D4A4B6B2E81((&V_4), (1.0), NULL);
+		AndroidNotification_set_FireTime_mF3EF2E73DDC86E2A3C385005F6678DBDFF6BE340_inline((&V_3), L_3, NULL);
+		AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 L_4 = V_3;
+		V_1 = L_4;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:39>
+		AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18 L_5 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(AndroidNotificationCenter_t2CFF9EDE8FB85C6993B260A6A9E6225D384D173A_il2cpp_TypeInfo_var);
+		int32_t L_6;
+		L_6 = AndroidNotificationCenter_SendNotification_mFADE76DB5826511F62598D5DDC8982904AAD7684(L_5, _stringLiteral290EBB0748839637C59B28BDDBD8C6F10B9A42AA, NULL);
+		V_2 = L_6;
+	}
+
+IL_0074:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/OnCloseNotification.cs:42>
+		return;
+	}
+}
+// Method Definition Index: 72856
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCloseNotification__ctor_m7E59AFD31B2B511F3FC04A94A93C5E4B951EC763 (OnCloseNotification_t36DEC131EA3391FF3B500E2DC82095F8E308ADB2* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72857
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PauseManager_Pause_m5350C40CD74C363383DC16CF20C9D42ED699C80C (PauseManager_t84975A438A2233D672703B683A1E557962911022* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:12>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___pauseUI;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:13>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:14>
+		return;
+	}
+}
+// Method Definition Index: 72858
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PauseManager_Restart_m2BAC5DBE384A73193BD33A9BF4092E546A91F108 (PauseManager_t84975A438A2233D672703B683A1E557962911022* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:18>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		int32_t L_1;
+		L_1 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_0), NULL);
+		SceneManager_LoadScene_m0957E62F2A0A0243C79394E5B74E8EFA86BE5ED1(L_1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:19>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:20>
+		return;
+	}
+}
+// Method Definition Index: 72859
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PauseManager_Home_m5057EE4A060E75EF668583D644485F35678FD67B (PauseManager_t84975A438A2233D672703B683A1E557962911022* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:25>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		int32_t L_1;
+		L_1 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_0), NULL);
+		SceneManager_LoadScene_m0957E62F2A0A0243C79394E5B74E8EFA86BE5ED1(((int32_t)il2cpp_codegen_subtract(L_1, 1)), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:26>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 72860
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PauseManager_Resume_mD57B69FF3538526C69088E80ABCD0E885DED87ED (PauseManager_t84975A438A2233D672703B683A1E557962911022* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:31>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___pauseUI;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:32>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:33>
+		return;
+	}
+}
+// Method Definition Index: 72861
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PauseManager_OnApplicationFocus_m18FD21D4CAE82DE8923B011A9C6CB26227C3EE18 (PauseManager_t84975A438A2233D672703B683A1E557962911022* __this, bool ___0_hasFocus, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:37>
+		bool L_0 = ___0_hasFocus;
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:39>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___pauseUI;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:40>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+	}
+
+IL_0023:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PauseManager.cs:42>
+		return;
+	}
+}
+// Method Definition Index: 72862
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PauseManager__ctor_m788EE397EDE791BFFD154E39196C6846960C5929 (PauseManager_t84975A438A2233D672703B683A1E557962911022* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72863
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerTouch_OnEnable_m2281B0EAAEDDBDA4AF90E946AA247040F1A239D5 (PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:32>
+		EnhancedTouchSupport_Enable_mD8F0AC9B4B4DDBCA5EA779F35A5C28394D3FF6CE(NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:33>
+		return;
+	}
+}
+// Method Definition Index: 72864
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerTouch_Start_m41BB8CC8D4491293ACB51E57C837B5A5A9E226D3 (PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:38>
+		__this->___score = 0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:41>
+		__this->___GameOver = (bool)0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:43>
+		__this->___isPaused = (bool)0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 72865
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerTouch_Update_m72C6CDC590D340D112406F3E8D530BE84FCC0EE8 (PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisGameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D_m33A6CA48284E31C4596D245C06BCC0674DF150EE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5260DA087A42DA0A09C18DD8E5AC18CE37FC21C1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB62A6279BAC2671EC47564022B9FD24B0A1F5317);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC8BC34ACE98A26F112496A510E34CE10A5665B8E);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	bool V_6 = false;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	bool V_8 = false;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_9;
+	memset((&V_9), 0, sizeof(V_9));
+	bool V_10 = false;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	float V_12 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_13;
+	memset((&V_13), 0, sizeof(V_13));
+	bool V_14 = false;
+	bool V_15 = false;
+	bool V_16 = false;
+	bool V_17 = false;
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_18;
+	memset((&V_18), 0, sizeof(V_18));
+	int32_t G_B10_0 = 0;
+	int32_t G_B15_0 = 0;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:50>
+		float L_0;
+		L_0 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
+		V_0 = (bool)((((float)L_0) == ((float)(0.0f)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:52>
+		__this->___isPaused = (bool)1;
+		goto IL_0035;
+	}
+
+IL_001c:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:54>
+		float L_2;
+		L_2 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
+		V_1 = (bool)((((float)L_2) == ((float)(1.0f)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:56>
+		__this->___isPaused = (bool)0;
+	}
+
+IL_0035:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:61>
+		il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+		ReadOnlyArray_1_t3D5F71F2FAC15E8E7413E1B4BDCCA92D49962E72 L_4;
+		L_4 = Touch_get_activeTouches_m10CB2BE5EC26DB9CF742196282FCF10C090AAD11(NULL);
+		V_3 = L_4;
+		Enumerator_t1401BB8858A2A2ED1A0698D23EB25FD52FAC9B34 L_5;
+		L_5 = ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F((&V_3), ReadOnlyArray_1_GetEnumerator_m337048790A2E77A5E4DFDF36992EB8BCFFD6133F_RuntimeMethod_var);
+		V_2 = L_5;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_01e9:
+			{
+				Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C((&V_2), Enumerator_Dispose_m5AEE7816CF0CCC6427AFBADCEA8D6A8AD7FED67C_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_01db_1;
+			}
+
+IL_0049_1:
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:61>
+				Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 L_6;
+				L_6 = Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688((&V_2), Enumerator_get_Current_m9A45E8C925C87EA4F8D9A4454F48055A04249688_RuntimeMethod_var);
+				V_4 = L_6;
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:63>
+				bool L_7 = __this->___isPaused;
+				V_5 = (bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0);
+				bool L_8 = V_5;
+				if (!L_8)
+				{
+					goto IL_01da_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:66>
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				bool L_9;
+				L_9 = Touch_get_isTap_m48E7409F15259BE6D04C66ADDA71F6037E4AD4B3((&V_4), NULL);
+				if (!L_9)
+				{
+					goto IL_007b_1;
+				}
+			}
+			{
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				int32_t L_10;
+				L_10 = Touch_get_tapCount_m06A6261A941A678FAA29419D7B8F07B16EF07F75((&V_4), NULL);
+				G_B10_0 = ((((int32_t)L_10) == ((int32_t)2))? 1 : 0);
+				goto IL_007c_1;
+			}
+
+IL_007b_1:
+			{
+				G_B10_0 = 0;
+			}
+
+IL_007c_1:
+			{
+				V_6 = (bool)G_B10_0;
+				bool L_11 = V_6;
+				if (!L_11)
+				{
+					goto IL_00bf_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:68>
+				Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_12;
+				L_12 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13;
+				L_13 = Touch_get_screenPosition_mAEBB428F1E62308A2C3E32A56CBEFCA9F7530B03((&V_4), NULL);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+				L_14 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_13, NULL);
+				NullCheck(L_12);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+				L_15 = Camera_ScreenToWorldPoint_m5EA3148F070985EC72127AAC3448D8D6ABE6E7E5(L_12, L_14, NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
+				L_16 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_15, NULL);
+				V_7 = L_16;
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:69>
+				PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* L_17 = __this->___poolerDoubleTaps;
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = V_7;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+				L_19 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_18, NULL);
+				NullCheck(L_17);
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20;
+				L_20 = PoolingDoubleTaps_GetDoubleTap_m56803316F3A1DFC65D9485003300A21A824E4E32(L_17, L_19, NULL);
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:72>
+				Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9(NULL);
+				goto IL_01d9_1;
+			}
+
+IL_00bf_1:
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:75>
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				bool L_21;
+				L_21 = Touch_get_isTap_m48E7409F15259BE6D04C66ADDA71F6037E4AD4B3((&V_4), NULL);
+				if (!L_21)
+				{
+					goto IL_00d7_1;
+				}
+			}
+			{
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				int32_t L_22;
+				L_22 = Touch_get_tapCount_m06A6261A941A678FAA29419D7B8F07B16EF07F75((&V_4), NULL);
+				G_B15_0 = ((((int32_t)((((int32_t)L_22) == ((int32_t)2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+				goto IL_00d8_1;
+			}
+
+IL_00d7_1:
+			{
+				G_B15_0 = 0;
+			}
+
+IL_00d8_1:
+			{
+				V_8 = (bool)G_B15_0;
+				bool L_23 = V_8;
+				if (!L_23)
+				{
+					goto IL_011b_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:77>
+				Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_24;
+				L_24 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_25;
+				L_25 = Touch_get_screenPosition_mAEBB428F1E62308A2C3E32A56CBEFCA9F7530B03((&V_4), NULL);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+				L_26 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_25, NULL);
+				NullCheck(L_24);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+				L_27 = Camera_ScreenToWorldPoint_m5EA3148F070985EC72127AAC3448D8D6ABE6E7E5(L_24, L_26, NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28;
+				L_28 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_27, NULL);
+				V_9 = L_28;
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:80>
+				PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* L_29 = __this->___poolerRegularTaps;
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30 = V_9;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+				L_31 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_30, NULL);
+				NullCheck(L_29);
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_32;
+				L_32 = PoolingRegularTaps_GetRegularTap_m783C65B25AA3DA0876A650F5DB080325E7323297(L_29, L_31, NULL);
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:85>
+				Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9(NULL);
+				goto IL_01d9_1;
+			}
+
+IL_011b_1:
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:92>
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				bool L_33;
+				L_33 = Touch_get_isInProgress_mBAB5B9955091386836522092465FD4692100F670((&V_4), NULL);
+				V_10 = (bool)((((int32_t)L_33) == ((int32_t)0))? 1 : 0);
+				bool L_34 = V_10;
+				if (!L_34)
+				{
+					goto IL_01d9_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:94>
+				il2cpp_codegen_runtime_class_init_inline(Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_il2cpp_TypeInfo_var);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_35;
+				L_35 = Touch_get_screenPosition_mAEBB428F1E62308A2C3E32A56CBEFCA9F7530B03((&V_4), NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_36;
+				L_36 = Touch_get_startScreenPosition_mAF62C4C8C812B9E36855A6CB63B8493F8ED3E0C7((&V_4), NULL);
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_37;
+				L_37 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_35, L_36, NULL);
+				V_11 = L_37;
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:95>
+				V_12 = (100.0f);
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:96>
+				float L_38;
+				L_38 = Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline((&V_11), NULL);
+				float L_39 = V_12;
+				V_14 = (bool)((((float)L_38) > ((float)L_39))? 1 : 0);
+				bool L_40 = V_14;
+				if (!L_40)
+				{
+					goto IL_0169_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:99>
+				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralC8BC34ACE98A26F112496A510E34CE10A5665B8E, NULL);
+			}
+
+IL_0169_1:
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:103>
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_41;
+				L_41 = Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline((&V_11), NULL);
+				V_13 = L_41;
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:105>
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_42 = V_13;
+				float L_43 = L_42.___x;
+				V_15 = (bool)((((double)((double)L_43)) > ((double)(0.5)))? 1 : 0);
+				bool L_44 = V_15;
+				if (!L_44)
+				{
+					goto IL_01a6_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:108>
+				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral5260DA087A42DA0A09C18DD8E5AC18CE37FC21C1, NULL);
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:109>
+				SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* L_45 = __this->___Swiper;
+				NullCheck(L_45);
+				SwipeAttacks_SwipeRight_mA4ABFB66FF9B9295AE98991679C0DF9118E5D406(L_45, NULL);
+				goto IL_01d8_1;
+			}
+
+IL_01a6_1:
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:111>
+				Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_46 = V_13;
+				float L_47 = L_46.___x;
+				V_16 = (bool)((((double)((double)L_47)) < ((double)(-0.5)))? 1 : 0);
+				bool L_48 = V_16;
+				if (!L_48)
+				{
+					goto IL_01d8_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:114>
+				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralB62A6279BAC2671EC47564022B9FD24B0A1F5317, NULL);
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:115>
+				SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* L_49 = __this->___Swiper;
+				NullCheck(L_49);
+				SwipeAttacks_SwipeLeft_mD2116E69B922AF8F019F41BDFC0AA307F4BF5711(L_49, NULL);
+			}
+
+IL_01d8_1:
+			{
+			}
+
+IL_01d9_1:
+			{
+			}
+
+IL_01da_1:
+			{
+			}
+
+IL_01db_1:
+			{
+				//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:61>
+				bool L_50;
+				L_50 = Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D((&V_2), Enumerator_MoveNext_m82F3D32E3AA31DB80C5890560488F0A74E47196D_RuntimeMethod_var);
+				if (L_50)
+				{
+					goto IL_0049_1;
+				}
+			}
+			{
+				goto IL_01f8;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_01f8:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:123>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_51 = __this->___completion;
+		NullCheck(L_51);
+		GameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D* L_52;
+		L_52 = GameObject_GetComponent_TisGameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D_m33A6CA48284E31C4596D245C06BCC0674DF150EE(L_51, GameObject_GetComponent_TisGameComplete_t59780496B63E883531C9EF2F019E13A89F9E640D_m33A6CA48284E31C4596D245C06BCC0674DF150EE_RuntimeMethod_var);
+		int32_t L_53 = __this->___score;
+		NullCheck(L_52);
+		L_52->___score = L_53;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:127>
+		bool L_54 = __this->___GameOver;
+		V_17 = L_54;
+		bool L_55 = V_17;
+		if (!L_55)
+		{
+			goto IL_0232;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:129>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_56;
+		L_56 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_18 = L_56;
+		int32_t L_57;
+		L_57 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_18), NULL);
+		SceneManager_LoadScene_m0957E62F2A0A0243C79394E5B74E8EFA86BE5ED1(((int32_t)il2cpp_codegen_add(L_57, 1)), NULL);
+	}
+
+IL_0232:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PlayerTouch.cs:132>
+		return;
+	}
+}
+// Method Definition Index: 72866
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerTouch__ctor_mC99735FA00A8DAFF3C007B7BC3C227F7FAE6BBF1 (PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72867
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingDoubleTaps_SpawnDoubleTaps_m887EECC3F54334DE3DDA47D9462188144F5740E6 (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_doubleTapPrefab, List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___1_pool, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_location, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral44C650B180A3116F1D402D06A1FED7A5FEA6D7F7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCAC5198CA8FBE0C2817AB852ADE682EB0E3157C);
+		s_Il2CppMethodInitialized = true;
+	}
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_3 = NULL;
+	bool V_4 = false;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:19>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:20>
+		int32_t L_0 = __this->___spawnedTotal;
+		int32_t L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_defaults.int32_class, &L_1);
+		String_t* L_3;
+		L_3 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral44C650B180A3116F1D402D06A1FED7A5FEA6D7F7, L_2, NULL);
+		int32_t L_4 = __this->___pooledTotal;
+		int32_t L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_defaults.int32_class, &L_5);
+		String_t* L_7;
+		L_7 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralBCAC5198CA8FBE0C2817AB852ADE682EB0E3157C, L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_3, L_7, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_8, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:23>
+		V_1 = 0;
+		goto IL_0092;
+	}
+
+IL_003a:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:25>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_9 = ___1_pool;
+		int32_t L_10 = V_1;
+		NullCheck(L_9);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
+		L_11 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_9, L_10, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		NullCheck(L_11);
+		bool L_12;
+		L_12 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_11, NULL);
+		V_2 = (bool)((((int32_t)L_12) == ((int32_t)0))? 1 : 0);
+		bool L_13 = V_2;
+		if (!L_13)
+		{
+			goto IL_008d;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:28>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_14 = ___1_pool;
+		int32_t L_15 = V_1;
+		NullCheck(L_14);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
+		L_16 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_14, L_15, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_16, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___2_location;
+		NullCheck(L_17);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_17, L_18, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:29>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_19 = ___1_pool;
+		int32_t L_20 = V_1;
+		NullCheck(L_19);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21;
+		L_21 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_19, L_20, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		NullCheck(L_21);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22;
+		L_22 = GameObject_get_gameObject_m0878015B8CF7F5D432B583C187725810D27B57DC(L_21, NULL);
+		NullCheck(L_22);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_22, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:30>
+		int32_t L_23 = __this->___pooledTotal;
+		__this->___pooledTotal = ((int32_t)il2cpp_codegen_add(L_23, 1));
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:31>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_24 = ___1_pool;
+		int32_t L_25 = V_1;
+		NullCheck(L_24);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26;
+		L_26 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_24, L_25, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		V_3 = L_26;
+		goto IL_00c8;
+	}
+
+IL_008d:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:23>
+		int32_t L_27 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+	}
+
+IL_0092:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:23>
+		int32_t L_28 = V_1;
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_29 = ___1_pool;
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_inline(L_29, List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		V_4 = (bool)((((int32_t)L_28) < ((int32_t)L_30))? 1 : 0);
+		bool L_31 = V_4;
+		if (L_31)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:36>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_32 = ___0_doubleTapPrefab;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = ___2_location;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_34;
+		L_34 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_35;
+		L_35 = Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4(L_32, L_33, L_34, Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4_RuntimeMethod_var);
+		V_0 = L_35;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:37>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_36 = ___1_pool;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_37 = V_0;
+		NullCheck(L_36);
+		List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_inline(L_36, L_37, List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_RuntimeMethod_var);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:38>
+		int32_t L_38 = __this->___spawnedTotal;
+		__this->___spawnedTotal = ((int32_t)il2cpp_codegen_add(L_38, 1));
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:39>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_39 = V_0;
+		V_3 = L_39;
+		goto IL_00c8;
+	}
+
+IL_00c8:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:40>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = V_3;
+		return L_40;
+	}
+}
+// Method Definition Index: 72868
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingDoubleTaps_GetDoubleTap_m56803316F3A1DFC65D9485003300A21A824E4E32 (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_location, const RuntimeMethod* method) 
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:45>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___doubleTapArea;
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_1 = __this->___poolDoubleTaps;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_location;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = PoolingDoubleTaps_SpawnDoubleTaps_m887EECC3F54334DE3DDA47D9462188144F5740E6(__this, L_0, L_1, L_2, NULL);
+		V_0 = L_3;
+		goto IL_0017;
+	}
+
+IL_0017:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:46>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 72869
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoolingDoubleTaps_Start_mF7CAF1E30340865C11F19BE3A8880BBC00BADD6E (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 72870
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoolingDoubleTaps_Update_mE862A10617A7372D3008BCC1D337516013279A18 (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 72871
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoolingDoubleTaps__ctor_mB0DB631935C84B5C72B19609C3822F16DE2900C0 (PoolingDoubleTaps_t1701AA145A3783569E2569EA7E09EE60D9E8A018* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:11>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_0 = (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*)il2cpp_codegen_object_new(List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC(L_0, List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		__this->___poolDoubleTaps = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___poolDoubleTaps), (void*)L_0);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:14>
+		__this->___spawnedTotal = 0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingDoubleTaps.cs:15>
+		__this->___pooledTotal = 0;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72872
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingRegularTaps_SpawnRegularTaps_mBB134745A3E9E95D8E1E4F3015F60D021F72BA91 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_regularTapPrefab, List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___1_pool, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_location, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral44C650B180A3116F1D402D06A1FED7A5FEA6D7F7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCAC5198CA8FBE0C2817AB852ADE682EB0E3157C);
+		s_Il2CppMethodInitialized = true;
+	}
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_3 = NULL;
+	bool V_4 = false;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:20>
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:21>
+		int32_t L_0 = __this->___spawnedTotal;
+		int32_t L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_defaults.int32_class, &L_1);
+		String_t* L_3;
+		L_3 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral44C650B180A3116F1D402D06A1FED7A5FEA6D7F7, L_2, NULL);
+		int32_t L_4 = __this->___pooledTotal;
+		int32_t L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_defaults.int32_class, &L_5);
+		String_t* L_7;
+		L_7 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralBCAC5198CA8FBE0C2817AB852ADE682EB0E3157C, L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_3, L_7, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_8, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:24>
+		V_1 = 0;
+		goto IL_0092;
+	}
+
+IL_003a:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:26>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_9 = ___1_pool;
+		int32_t L_10 = V_1;
+		NullCheck(L_9);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
+		L_11 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_9, L_10, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		NullCheck(L_11);
+		bool L_12;
+		L_12 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_11, NULL);
+		V_2 = (bool)((((int32_t)L_12) == ((int32_t)0))? 1 : 0);
+		bool L_13 = V_2;
+		if (!L_13)
+		{
+			goto IL_008d;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:29>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_14 = ___1_pool;
+		int32_t L_15 = V_1;
+		NullCheck(L_14);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
+		L_16 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_14, L_15, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_16, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___2_location;
+		NullCheck(L_17);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_17, L_18, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:30>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_19 = ___1_pool;
+		int32_t L_20 = V_1;
+		NullCheck(L_19);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21;
+		L_21 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_19, L_20, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		NullCheck(L_21);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22;
+		L_22 = GameObject_get_gameObject_m0878015B8CF7F5D432B583C187725810D27B57DC(L_21, NULL);
+		NullCheck(L_22);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_22, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:31>
+		int32_t L_23 = __this->___pooledTotal;
+		__this->___pooledTotal = ((int32_t)il2cpp_codegen_add(L_23, 1));
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:32>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_24 = ___1_pool;
+		int32_t L_25 = V_1;
+		NullCheck(L_24);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26;
+		L_26 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_24, L_25, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		V_3 = L_26;
+		goto IL_00c8;
+	}
+
+IL_008d:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:24>
+		int32_t L_27 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+	}
+
+IL_0092:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:24>
+		int32_t L_28 = V_1;
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_29 = ___1_pool;
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_inline(L_29, List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		V_4 = (bool)((((int32_t)L_28) < ((int32_t)L_30))? 1 : 0);
+		bool L_31 = V_4;
+		if (L_31)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:37>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_32 = ___0_regularTapPrefab;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = ___2_location;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_34;
+		L_34 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_35;
+		L_35 = Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4(L_32, L_33, L_34, Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4_RuntimeMethod_var);
+		V_0 = L_35;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:38>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_36 = ___1_pool;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_37 = V_0;
+		NullCheck(L_36);
+		List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_inline(L_36, L_37, List_1_Add_m43FBF207375C6E06B8C45ECE614F9B8008FB686E_RuntimeMethod_var);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:39>
+		int32_t L_38 = __this->___spawnedTotal;
+		__this->___spawnedTotal = ((int32_t)il2cpp_codegen_add(L_38, 1));
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:40>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_39 = V_0;
+		V_3 = L_39;
+		goto IL_00c8;
+	}
+
+IL_00c8:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:41>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = V_3;
+		return L_40;
+	}
+}
+// Method Definition Index: 72873
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* PoolingRegularTaps_GetRegularTap_m783C65B25AA3DA0876A650F5DB080325E7323297 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_location, const RuntimeMethod* method) 
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:46>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___regularTapArea;
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_1 = __this->___poolRegularTaps;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_location;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = PoolingRegularTaps_SpawnRegularTaps_mBB134745A3E9E95D8E1E4F3015F60D021F72BA91(__this, L_0, L_1, L_2, NULL);
+		V_0 = L_3;
+		goto IL_0017;
+	}
+
+IL_0017:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:47>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 72874
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoolingRegularTaps_Start_mF04B4029DEBBD7CE856326A600DA034EDE2C2117 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 72875
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoolingRegularTaps_Update_m451C016E6620108E103BB8F72289DB8B1D7F3337 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 72876
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoolingRegularTaps__ctor_m86CAE9ABA54A12862E08808991BC7B16FB10CCD2 (PoolingRegularTaps_t7D7B118F372416A301BD3FA9B5897E8812910976* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:12>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_0 = (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*)il2cpp_codegen_object_new(List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC(L_0, List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		__this->___poolRegularTaps = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___poolRegularTaps), (void*)L_0);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:15>
+		__this->___spawnedTotal = 0;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/PoolingRegularTaps.cs:16>
+		__this->___pooledTotal = 0;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72877
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RestartButton_RestartPress_m7ED4DA234B8AC99C32427341FD6EBFA19BC0E3E0 (RestartButton_tE31C42DA1E529C34261F9515F4B3BA17B88C8327* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/RestartButton.cs:11>
+		Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9(NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/RestartButton.cs:12>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		int32_t L_1;
+		L_1 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_0), NULL);
+		SceneManager_LoadScene_m0957E62F2A0A0243C79394E5B74E8EFA86BE5ED1(((int32_t)il2cpp_codegen_subtract(L_1, 1)), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/RestartButton.cs:13>
+		return;
+	}
+}
+// Method Definition Index: 72878
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RestartButton__ctor_m8251D811ED0C03C50E783899B89A558BB45B44E8 (RestartButton_tE31C42DA1E529C34261F9515F4B3BA17B88C8327* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72879
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreManager_Start_m7E00370AD0134DB3AEA647B9BA69055725AA83FE (ScoreManager_t86D4A06D4B38717B8C529883F37DA25BA5750F39* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ScoreManager.cs:16>
+		return;
+	}
+}
+// Method Definition Index: 72880
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreManager_Update_m68EC29B04B4118B51E293C1C3077D87FF3FE7811 (ScoreManager_t86D4A06D4B38717B8C529883F37DA25BA5750F39* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* G_B1_1 = NULL;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ScoreManager.cs:22>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___playerTouch;
+		NullCheck(L_0);
+		PlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4* L_1;
+		L_1 = GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945(L_0, GameObject_GetComponent_TisPlayerTouch_t6E63991D33DC2AED70A853B9C99E7C8E07995FE4_m3A081BE0DEC8B9FAEB6D16A734427F8B00F14945_RuntimeMethod_var);
+		NullCheck(L_1);
+		int32_t L_2 = L_1->___score;
+		__this->___score = L_2;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ScoreManager.cs:23>
+		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_3 = __this->___scoreDisplay;
+		int32_t* L_4 = (int32_t*)(&__this->___score);
+		String_t* L_5;
+		L_5 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_4, NULL);
+		String_t* L_6 = L_5;
+		if (L_6)
+		{
+			G_B2_0 = L_6;
+			G_B2_1 = L_3;
+			goto IL_0031;
+		}
+		G_B1_0 = L_6;
+		G_B1_1 = L_3;
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_0031:
+	{
+		NullCheck(G_B2_1);
+		VirtualActionInvoker1< String_t* >::Invoke(66, G_B2_1, G_B2_0);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/ScoreManager.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 72881
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreManager__ctor_mE5C264C34A9CBBAB72DCF99CCCC9841AF8F9FEE6 (ScoreManager_t86D4A06D4B38717B8C529883F37DA25BA5750F39* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72882
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StartButton_StartGame_mCB77FD9A4E1C3774211C18D291899FB875AF16C0 (StartButton_tF8F6A56061EF51B26F82FD5C23D529D030248545* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/StartButton.cs:10>
+		Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9(NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/StartButton.cs:11>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		int32_t L_1;
+		L_1 = Scene_get_buildIndex_m82B6E0C96C85C952B7A2D794DB73CDA99AA9A57E((&V_0), NULL);
+		SceneManager_LoadScene_m0957E62F2A0A0243C79394E5B74E8EFA86BE5ED1(((int32_t)il2cpp_codegen_add(L_1, 1)), NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/StartButton.cs:12>
+		return;
+	}
+}
+// Method Definition Index: 72883
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StartButton__ctor_m8454B8AF76546ABE9126D56D36A2AC0DDCA673B3 (StartButton_tF8F6A56061EF51B26F82FD5C23D529D030248545* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72884
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks_Start_mB801AC1A533D46A59F7C718A4C69C770AB88CD10 (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 72885
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SwipeAttacks_DefineSwipeRight_m70052323F7FCE96BC06047EE043A8EEF32FBFF6E (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* L_0 = (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346*)il2cpp_codegen_object_new(U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346_il2cpp_TypeInfo_var);
+		U3CDefineSwipeRightU3Ed__2__ctor_m2E2E307E6AC771C8D476A5F9522BCD1AAB3E5E0C(L_0, 0, NULL);
+		U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 72886
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SwipeAttacks_DefineSwipeLeft_m66957C0AD1ACC131A45CD7A65062432284789A5A (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* L_0 = (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC*)il2cpp_codegen_object_new(U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC_il2cpp_TypeInfo_var);
+		U3CDefineSwipeLeftU3Ed__3__ctor_mADAC414108626DB8CFBBC9C606A5A1A5A306EAA7(L_0, 0, NULL);
+		U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 72887
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks_SwipeRight_mA4ABFB66FF9B9295AE98991679C0DF9118E5D406 (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:45>
+		RuntimeObject* L_0;
+		L_0 = SwipeAttacks_DefineSwipeRight_m70052323F7FCE96BC06047EE043A8EEF32FBFF6E(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1;
+		L_1 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:46>
+		return;
+	}
+}
+// Method Definition Index: 72888
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks_SwipeLeft_mD2116E69B922AF8F019F41BDFC0AA307F4BF5711 (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:50>
+		RuntimeObject* L_0;
+		L_0 = SwipeAttacks_DefineSwipeLeft_m66957C0AD1ACC131A45CD7A65062432284789A5A(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1;
+		L_1 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_0, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:51>
+		return;
+	}
+}
+// Method Definition Index: 72889
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks_Update_m2180F3622563BC4502850A9EC25A4C7C2D2B6326 (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 72890
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwipeAttacks__ctor_m22DFADB183C3995D0EFB7B06169BB3FB7A5C7F7E (SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:9>
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_0 = (List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B*)il2cpp_codegen_object_new(List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B_il2cpp_TypeInfo_var);
+		List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC(L_0, List_1__ctor_m447372C1EF7141193B93090A77395B786C72C7BC_RuntimeMethod_var);
+		__this->___swipePartList = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___swipePartList), (void*)L_0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72891
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeLeftU3Ed__3__ctor_mADAC414108626DB8CFBBC9C606A5A1A5A306EAA7 (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 72892
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeLeftU3Ed__3_System_IDisposable_Dispose_m6295CD31D021DB29BC4EA441DD6B5B831A8E84CE (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 72893
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDefineSwipeLeftU3Ed__3_MoveNext_m490222C92F38785808E318A12FC48B4E1E939845 (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8C7F93D6AC4827C370732FB5DEB56EBB28BA0E09);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_0094;
+	}
+
+IL_0016:
+	{
+		return (bool)0;
+	}
+
+IL_0018:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:31>
+		SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* L_3 = __this->___U3CU3E4__this;
+		NullCheck(L_3);
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_4 = L_3->___swipePartList;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_inline(L_4, List_1_get_Count_m4C37ED2D928D63B80F55AF434730C2D64EEB9F22_RuntimeMethod_var);
+		__this->___U3CtotalListU3E5__1 = L_5;
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:33>
+		int32_t L_6 = __this->___U3CtotalListU3E5__1;
+		__this->___U3CiU3E5__2 = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
+		goto IL_00b3;
+	}
+
+IL_0046:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:36>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral8C7F93D6AC4827C370732FB5DEB56EBB28BA0E09, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:37>
+		SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* L_7 = __this->___U3CU3E4__this;
+		NullCheck(L_7);
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_8 = L_7->___swipePartList;
+		int32_t L_9 = __this->___U3CiU3E5__2;
+		NullCheck(L_8);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
+		L_10 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_8, L_9, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		__this->___U3CthisSwipeU3E5__3 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CthisSwipeU3E5__3), (void*)L_10);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:38>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = __this->___U3CthisSwipeU3E5__3;
+		NullCheck(L_11);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:39>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_12 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_12, (0.200000003f), NULL);
+		__this->___U3CU3E2__current = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_12);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0094:
+	{
+		__this->___U3CU3E1__state = (-1);
+		__this->___U3CthisSwipeU3E5__3 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CthisSwipeU3E5__3), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:33>
+		int32_t L_13 = __this->___U3CiU3E5__2;
+		V_1 = L_13;
+		int32_t L_14 = V_1;
+		__this->___U3CiU3E5__2 = ((int32_t)il2cpp_codegen_subtract(L_14, 1));
+	}
+
+IL_00b3:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:33>
+		int32_t L_15 = __this->___U3CiU3E5__2;
+		V_2 = (bool)((((int32_t)L_15) > ((int32_t)2))? 1 : 0);
+		bool L_16 = V_2;
+		if (L_16)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:41>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 72894
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDefineSwipeLeftU3Ed__3_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m5DA10CC6DFCBA948AAC88BDBE07DD93187D44F03 (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 72895
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeLeftU3Ed__3_System_Collections_IEnumerator_Reset_mE33A9F265AFE5184B9E4246518738011B03ED258 (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CDefineSwipeLeftU3Ed__3_System_Collections_IEnumerator_Reset_mE33A9F265AFE5184B9E4246518738011B03ED258_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 72896
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDefineSwipeLeftU3Ed__3_System_Collections_IEnumerator_get_Current_m9F6CF4BF460FC46DD90BAB53D57577EA8FA61BB4 (U3CDefineSwipeLeftU3Ed__3_tE8BA9C45C6C73A512181007433E340957EBED0CC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72897
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeRightU3Ed__2__ctor_m2E2E307E6AC771C8D476A5F9522BCD1AAB3E5E0C (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 72898
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeRightU3Ed__2_System_IDisposable_Dispose_m5C9E85904765D77BFC2E990420F84E58908D91BE (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 72899
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDefineSwipeRightU3Ed__2_MoveNext_m60C149B9441C3A2D58E637AD829778A69737BC95 (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA0DFB65E9A4D868602E865DD6492054E397FAEFC);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_0077;
+	}
+
+IL_0016:
+	{
+		return (bool)0;
+	}
+
+IL_0018:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:19>
+		__this->___U3CiU3E5__1 = 0;
+		goto IL_0096;
+	}
+
+IL_0029:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:22>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralA0DFB65E9A4D868602E865DD6492054E397FAEFC, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:23>
+		SwipeAttacks_t3A62ECF73B53350E728DCCA1BB22E07645F0341F* L_3 = __this->___U3CU3E4__this;
+		NullCheck(L_3);
+		List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* L_4 = L_3->___swipePartList;
+		int32_t L_5 = __this->___U3CiU3E5__1;
+		NullCheck(L_4);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979(L_4, L_5, List_1_get_Item_mE8DBE527F24D9CFED839C34216C475B716169979_RuntimeMethod_var);
+		__this->___U3CthisSwipeU3E5__2 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CthisSwipeU3E5__2), (void*)L_6);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:24>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___U3CthisSwipeU3E5__2;
+		NullCheck(L_7);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)1, NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:25>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_8 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_8, (0.200000003f), NULL);
+		__this->___U3CU3E2__current = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_8);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_0077:
+	{
+		__this->___U3CU3E1__state = (-1);
+		__this->___U3CthisSwipeU3E5__2 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CthisSwipeU3E5__2), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:19>
+		int32_t L_9 = __this->___U3CiU3E5__1;
+		V_1 = L_9;
+		int32_t L_10 = V_1;
+		__this->___U3CiU3E5__1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
+	}
+
+IL_0096:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:19>
+		int32_t L_11 = __this->___U3CiU3E5__1;
+		V_2 = (bool)((((int32_t)L_11) < ((int32_t)3))? 1 : 0);
+		bool L_12 = V_2;
+		if (L_12)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/SwipeAttacks.cs:27>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 72900
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDefineSwipeRightU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mB857A61F755D5253C1FC570FB41D0B1262F6C914 (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 72901
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDefineSwipeRightU3Ed__2_System_Collections_IEnumerator_Reset_m84FDEA32C9FAE6C12F72EAB81CD52415E8E6B45D (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CDefineSwipeRightU3Ed__2_System_Collections_IEnumerator_Reset_m84FDEA32C9FAE6C12F72EAB81CD52415E8E6B45D_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 72902
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDefineSwipeRightU3Ed__2_System_Collections_IEnumerator_get_Current_mF46DC8EA5E0301923635A35B4B6E602B54CB32A0 (U3CDefineSwipeRightU3Ed__2_t35C7456C1C91ACF697E3558CA998801EEAB69346* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72903
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapAreaDestroy_Start_m70E0E6E4BB3344057A490D3E94885706D973993B (TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:14>
+		return;
+	}
+}
+// Method Definition Index: 72904
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TapAreaDestroy_SelfDisable_mB5625012478B10697816145BDFBD068C233C187A (TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* L_0 = (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93*)il2cpp_codegen_object_new(U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93_il2cpp_TypeInfo_var);
+		U3CSelfDisableU3Ed__1__ctor_m832C87485B68125E6A28D2E710D2A34419EF960F(L_0, 0, NULL);
+		U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 72905
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapAreaDestroy_Update_m8EC5EB23622589F754528B6A3D1EA848FFE98EF5 (TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:30>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_0, NULL);
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:32>
+		RuntimeObject* L_3;
+		L_3 = TapAreaDestroy_SelfDisable_mB5625012478B10697816145BDFBD068C233C187A(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4;
+		L_4 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_3, NULL);
+	}
+
+IL_001f:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 72906
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TapAreaDestroy__ctor_mFDBF4E8D672D5487DFA7B39A73990DBD354CAC5F (TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 72907
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelfDisableU3Ed__1__ctor_m832C87485B68125E6A28D2E710D2A34419EF960F (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 72908
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelfDisableU3Ed__1_System_IDisposable_Dispose_m82FBE4DB4B9984BFAC3FDD9714A07150993327D8 (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+// Method Definition Index: 72909
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSelfDisableU3Ed__1_MoveNext_m69A78B6A4177A05D9605B686D4E99044F03B8920 (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	bool V_1 = false;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_003c;
+	}
+
+IL_0016:
+	{
+		return (bool)0;
+	}
+
+IL_0018:
+	{
+		__this->___U3CU3E1__state = (-1);
+		goto IL_0056;
+	}
+
+IL_0022:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:21>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_3 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_3, (1.0f), NULL);
+		__this->___U3CU3E2__current = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_3);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_003c:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:22>
+		TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* L_4 = __this->___U3CU3E4__this;
+		NullCheck(L_4);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_4, NULL);
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)0, NULL);
+	}
+
+IL_0056:
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:19>
+		TapAreaDestroy_t078185F3038CD7FC3F997492960390F4C6EBD3FF* L_6 = __this->___U3CU3E4__this;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_6, NULL);
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_7, NULL);
+		V_1 = L_8;
+		bool L_9 = V_1;
+		if (L_9)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:C:/Users/S25126706/Documents/GitHub/Mobile-Game-Development/Labwork/MobileClickerGame/Assets/Scripts/TapAreaDestroy.cs:25>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 72910
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelfDisableU3Ed__1_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m2083B805650B71A7689818F1CB6306C1B192F558 (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 72911
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelfDisableU3Ed__1_System_Collections_IEnumerator_Reset_mB16D9AD0378AE04E80FDEA7DAF8FBF428399D955 (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSelfDisableU3Ed__1_System_Collections_IEnumerator_Reset_mB16D9AD0378AE04E80FDEA7DAF8FBF428399D955_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 72912
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelfDisableU3Ed__1_System_Collections_IEnumerator_get_Current_m356F0768D7B98BCB1301014584AC1F7EAA431CF7 (U3CSelfDisableU3Ed__1_t6D5D4EA867AF93C08D078D1037489DCE2CAC5E93* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 70877
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Id_mF7C5C0A558A8B0936EAEE02E63FA75D3863491E8_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotificationChannel.cs:66>
+		String_t* L_0 = ___0_value;
+		__this->___U3CIdU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIdU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70879
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Name_m7BFE6876244461FD7C31E44737BE531FA1C8D06F_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotificationChannel.cs:71>
+		String_t* L_0 = ___0_value;
+		__this->___U3CNameU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70885
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Importance_mE15044EC9CF9254A9667DEC1212C42162B34A980_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotificationChannel.cs:93>
+		int32_t L_0 = ___0_value;
+		__this->___U3CImportanceU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 70881
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotificationChannel_set_Description_m1FEF9E6977640D864A5A47DFA4B88988E90C3D09_inline (AndroidNotificationChannel_tC6BA531E60083BC47807903A8486C2C2BF51FEEC* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotificationChannel.cs:76>
+		String_t* L_0 = ___0_value;
+		__this->___U3CDescriptionU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDescriptionU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70716
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Title_m35F0E43355F04357F2D9331A11704214DAB7A613_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotification.cs:98>
+		String_t* L_0 = ___0_value;
+		__this->___U3CTitleU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTitleU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70718
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_Text_mDED33D1FDAF3BAB04DBFEB2CBD805A2BE91F4AE8_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotification.cs:104>
+		String_t* L_0 = ___0_value;
+		__this->___U3CTextU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTextU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70720
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_SmallIcon_mA6AFEAD07BB549DF80E16532BB43301505E58083_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotification.cs:113>
+		String_t* L_0 = ___0_value;
+		__this->___U3CSmallIconU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSmallIconU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70726
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_LargeIcon_m5E693366C2066AD15EA7B4E451E08491CD81C2EB_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotification.cs:137>
+		String_t* L_0 = ___0_value;
+		__this->___U3CLargeIconU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CLargeIconU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 70722
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidNotification_set_FireTime_mF3EF2E73DDC86E2A3C385005F6678DBDFF6BE340_inline (AndroidNotification_t870D188EFDC943952EB96ECD295B41095EAA7E18* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.mobile.notifications@6e5da11136c3/Runtime/Android/AndroidNotification.cs:118>
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___0_value;
+		__this->___U3CFireTimeU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 45404
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:644>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		(&V_0)->___z = (0.0f);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 45403
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:640>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 45394
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:561>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 45387
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:274>
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_4;
+		L_4 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))))));
+		return ((float)L_4);
+	}
+}
+// Method Definition Index: 45379
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:194>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
+		L_0 = Vector2_Normalize_m52526AC1D25ED668DF8A5DE540769FA7D5671FC7(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 45293
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:75>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
+		return L_0;
+	}
+}
+// Method Definition Index: 21257
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 21267
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_0;
+		int32_t L_7 = V_1;
+		RuntimeObject* L_8 = ___0_item;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (RuntimeObject*)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_9 = ___0_item;
+		List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return;
+	}
+}
